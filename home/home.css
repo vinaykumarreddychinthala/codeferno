@@ -1,0 +1,416 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather&family=Poppins:wght@300&family=Ubuntu:wght@300&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Merriweather', serif;
+    font-family: 'Poppins', sans-serif;
+    font-family: 'Ubuntu', sans-serif;;
+
+}
+
+html {
+    height: 100%;
+    /*background: radial-gradient(ellipse at bottom, #1B2735 0%, #090A0F 100%);*/
+    background-color: #090A0F;
+    background-size: cover;
+
+}
+
+
+body{
+    
+}
+
+
+
+nav{
+    height: 80px;
+    display: flex;
+    align-items: center;
+    background-color: rgba(131, 131, 131, 0.1);
+    justify-content: space-between;
+    padding: 0px 50px 0px 100px;
+    transition: 0.5s ease;
+ 
+
+}
+
+
+
+nav .menu-btn i{
+    color: white;
+    font-size: 33px;
+    cursor: pointer;
+    display: none;
+}
+
+nav .logo{
+    font-size: 33px;
+    color: white;
+    font-weight: 600;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+}
+
+nav ul li{
+    margin: 0 5px;
+   
+}
+nav ul li a{
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    padding: 8px 10px;
+    border-radius: 5px; 
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+}
+
+nav ul li a:hover,
+nav ul li a.active{
+    color: #000000;
+    background: rgba(255, 255, 255, 0.9);
+}
+#click{
+    display: none;
+}
+
+
+@media (max-width: 940px){
+    nav ul{
+        position: fixed;
+        top: 80px;
+        left: -100%;
+        background: #111;
+        height: 100vh;
+        width: 100%;
+        display: block;
+        text-align: center;
+        transition: all 0.8s ease;
+        z-index: 5;
+        
+       
+    }
+
+    nav{
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 5;
+      background-color: #1e1e1e;
+    }
+    nav .menu-btn i{
+        display: block;
+    }
+
+
+    #click:checked ~ .menu-btn i:before{
+        content: "\f00d"
+    }
+
+    #click:checked ~ ul{
+        left: 0%;
+    }
+
+    nav ul li{
+        margin: 40px 0;
+    }
+
+
+    nav ul li a{
+        font-size: 20px;
+        display: block;
+    }
+
+
+
+    nav ul li a:hover,
+    nav ul li a.active{
+    color: cyan;
+    background: none;
+    }
+
+    nav .logo{
+        
+        margin-left: -10vh;
+    }
+
+    
+
+}
+
+
+
+
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    margin-top: 12vh;
+}
+
+
+
+.main-header
+{
+
+    background-image: linear-gradient(
+    -225deg,
+    #5333c7 0%,
+    #c0afd3 29%,
+    #c491a2 67%,
+    #ece871 100%
+  );
+  background-size: auto auto;
+  background-clip: border-box;
+  background-size: 200% auto;
+  color: #fff;
+  background-clip: text;
+  text-fill-color: transparent;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: textclip 2s linear infinite;
+  display: inline-block;
+    font-size: 45px;
+}
+
+@keyframes textclip {
+    to {
+      background-position: 200% center;
+    }
+  }
+    
+  
+  @media (max-width: 1090px){
+      .main-header{
+          font-size: 30px;
+      }
+  }
+
+  @media (max-width: 940px){
+    .main-header{
+      margin-top: 12vh;
+    }
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.card-1{
+  display: flex;
+  flex-direction: row;
+  gap: 18vh;
+
+}
+
+
+.card-2{
+  display: flex;
+  flex-direction: row;
+  gap: 18vh;
+}
+
+
+
+
+figure {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 355px;
+  min-width: 375px;
+  height: 500px;
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  overflow: hidden;
+  margin-top: 15vh;
+  margin-bottom: 15vh;
+
+}
+figure:hover {
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.25), 0 10px 10px rgba(0, 0, 0, 0.22);
+}
+figure:hover h1 {
+  opacity: 0;
+  transform: scale(0.7);
+}
+figure:hover img {
+  transform: scale(1.25);
+}
+figure:hover figcaption {
+  bottom: 0;
+}
+figure h1 {
+  position: absolute;
+  top: 50px;
+  left: 50px;
+ 
+  margin: 0;
+  padding: 0;
+  color: white;
+  font-size: 60px;
+  font-weight: 100;
+  line-height: 1;
+  opacity: 1;
+  transform: scale(1);
+  transition: 0.25s ease;
+  z-index: 4;
+}
+figure img {
+  height: 100%;
+  
+  transition: 0.25s;
+}
+figure figcaption {
+  position: absolute;
+  bottom: -45%;/*customize this according to text*/
+  left: 0;
+  width: 100%;
+  margin: 0;
+  padding: 30px;
+  background-color: rgba(0, 0, 0, 0.85);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+  color: white;
+  line-height: 1;
+  transition: 0.25s;
+}
+figure figcaption h3 {
+  margin: 0 0 20px;
+  padding: 0;
+}
+figure figcaption p {
+  font-size: 14px;
+  line-height: 1.75;
+}
+figure figcaption button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 10px 0 0;
+  padding: 10px 30px;
+  background-color: #1abc9c;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  margin-left: 30%;
+}
+
+
+
+
+@media (max-width: 940px){
+  .card-1{
+    flex-direction: column;
+    gap: 5vh;
+    
+  }
+
+  .card-2{
+    flex-direction: column;
+    margin-top: -5vh;
+    gap: 5vh;
+  }
+
+
+}
+
+
+
+
+
+
+
+@media only screen and (max-width: 480px) {
+  figure {
+    width: 300px;
+    min-width: 250px;
+    height: 400px;
+    margin-top: 5vh;
+    margin-bottom: 5vh;
+  }
+  figure h1{
+    left: 35px;
+    font-size: 50px;
+  }
+
+  figure figcaption{
+    bottom: -69%;
+  }
+  figure figcaption button{
+    margin-left: 24%;
+  }
+  .card-2{
+    margin-top: 5vh;
+  }
+}
+
+
+@media only screen and (max-width: 300px) {
+  figure {
+    width: 250px;
+    min-width: 250px;
+    height: 370px;
+    margin-top: 5vh;
+    margin-bottom: 5vh;
+  }
+  figure h1{
+    left: 34px;
+    font-size: 40px;
+  }
+
+  figure figcaption{
+    bottom: -90%;
+  }
+  figure figcaption button{
+    margin-left: 18%;
+  }
+  .card-2{
+    margin-top: 5vh;
+  }
+}
+
+
