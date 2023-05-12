@@ -19,9 +19,7 @@ html {
 }
 
 
-body{
-    
-}
+
 
 
 
@@ -36,6 +34,7 @@ nav{
  
 
 }
+
 
 
 
@@ -296,7 +295,17 @@ figure h1 {
   transform: scale(1);
   transition: 0.25s ease;
   z-index: 4;
+  background: linear-gradient(to left,
+  #5333c7 0%,
+  #c0afd3 29%,
+  #c491a2 67%,
+  #ece871 100%
+  );
+  background-position: 0 100%;
+  background-size: 100% 4px;
+  background-repeat: repeat-x;
 }
+
 figure img {
   height: 100%;
   
@@ -311,6 +320,7 @@ figure figcaption {
   padding: 30px;
   background-color: rgba(0, 0, 0, 0.85);
   box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+
   color: white;
   line-height: 1;
   transition: 0.25s;
@@ -339,6 +349,17 @@ figure figcaption button {
   margin-left: 30%;
 }
 
+#fig-2 h1{
+  left: 69px;
+}
+
+#fig-3 h1{
+  left: 65px;
+}
+
+#fig-4 h1{
+  left: 75px;
+}
 
 
 
@@ -385,6 +406,19 @@ figure figcaption button {
   }
   .card-2{
     margin-top: 5vh;
+  }
+
+
+  #fig-2 h1{
+    left: 53px;
+  }
+  
+  #fig-3 h1{
+    left: 53px;
+  }
+  
+  #fig-4 h1{
+    left: 58px;
   }
 }
 
