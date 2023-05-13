@@ -261,14 +261,17 @@ figure {
   height: 500px;
   border-radius: 10px;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+  
   transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
   overflow: hidden;
   margin-top: 15vh;
   margin-bottom: 15vh;
 
+
 }
 figure:hover {
   box-shadow: 0 14px 28px rgba(0, 0, 0, 0.25), 0 10px 10px rgba(0, 0, 0, 0.22);
+  
 }
 figure:hover h1 {
   opacity: 0;
@@ -287,25 +290,36 @@ figure h1 {
  
   margin: 0;
   padding: 0;
-  color: white;
+  color: #fff;
   font-size: 60px;
   font-weight: 100;
   line-height: 1;
   opacity: 1;
+  
   transform: scale(1);
   transition: 0.25s ease;
   z-index: 4;
-  background: linear-gradient(to left,
-  #5333c7 0%,
-  #c0afd3 29%,
-  #c491a2 67%,
-  #ece871 100%
-  );
-  background-position: 0 100%;
-  background-size: 100% 4px;
-  background-repeat: repeat-x;
+
+
+
+
+  -webkit-animation: glow 1s ease-in-out infinite alternate;
+  -moz-animation: glow 1s ease-in-out infinite alternate;
+  animation: glow 1s ease-in-out infinite alternate;
+  text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #0d05ed, 0 0 40px #0d05ed, 0 0 50px #0d05ed, 0 0 60px #0d05ed, 0 0 70px #0d05ed;
+
+
 }
 
+/*
+@-webkit-keyframes glow {
+  from {
+    text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #0d05ed, 0 0 40px #0d05ed, 0 0 50px #0d05ed, 0 0 60px #0d05ed, 0 0 70px #0d05ed;
+  }
+  to {
+    text-shadow: 0 0 20px #fff, 0 0 30px #00FFFF, 0 0 40px #00FFFF, 0 0 50px #00FFFF, 0 0 60px #00FFFF, 0 0 70px #00FFFF, 0 0 80px #00FFFF;
+  }
+}*/
 figure img {
   height: 100%;
   
@@ -313,7 +327,7 @@ figure img {
 }
 figure figcaption {
   position: absolute;
-  bottom: -45%;/*customize this according to text*/
+  bottom: -35%;/*customize this according to text*/
   left: 0;
   width: 100%;
   margin: 0;
@@ -351,6 +365,7 @@ figure figcaption button {
 
 #fig-2 h1{
   left: 69px;
+
 }
 
 #fig-3 h1{
@@ -360,6 +375,7 @@ figure figcaption button {
 #fig-4 h1{
   left: 75px;
 }
+
 
 
 
@@ -399,16 +415,25 @@ figure figcaption button {
   }
 
   figure figcaption{
-    bottom: -69%;
+    bottom: -45%;
   }
   figure figcaption button{
     margin-left: 24%;
+  }
+  figure .fig-4 figcaption{
+    bottom: -00%;
   }
   .card-2{
     margin-top: 5vh;
   }
 
+  .fig-4 figcaption{
+    bottom: -50%;
+  }
 
+  .fig-3 figcaption{
+    bottom: -50%;
+  }
   #fig-2 h1{
     left: 53px;
   }
@@ -444,6 +469,23 @@ figure figcaption button {
   }
   .card-2{
     margin-top: 5vh;
+  }
+
+
+  .fig-2 figcaption{
+    bottom: -62%;
+  }
+  .fig-1 figcaption{
+    bottom: -62%;
+  }
+
+
+  .fig-3 figcaption{
+    bottom: -62%;
+  }
+
+  .fig-4 figcaption{
+    bottom: -62%;
   }
 }
 
