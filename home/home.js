@@ -48,23 +48,22 @@ screen.onmouseenter = event => {
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+$('.testi.owl-carousel').owlCarousel({
+  items: 2,
+  margin:10,
+  lazyLoad: true,
+  dots:true,
+  autoPlay: true,
+  autoPlayTimeout: 3000,
+  responsive:{
+    0:{
+      items:1,
+    },
+    600:{
+      items:2,
+    },
+    1000:{
+      items:2,
+    }
+  }
+});
