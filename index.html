@@ -17,6 +17,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
     <script nomodule src="https://unpkg.com/@google/model-viewer/dist/model-viewer-legacy.js"></script>
+
     <link rel="stylesheet" href="node_modules/modern-normalize/modern-normalize.css" />
 
     <script src="https://kit.fontawesome.com/039cfd03cd.js" crossorigin="anonymous"></script>
@@ -25,7 +26,43 @@
   <body>
 
 
-    
+
+
+
+    <div class="loader">
+      
+        <main>
+          
+          <svg class="ip" viewBox="0 0 256 128" width="256px" height="128px" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="grad1" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#5ebd3e" />
+                <stop offset="33%" stop-color="#ffb900" />
+                <stop offset="67%" stop-color="#f78200" />
+                <stop offset="100%" stop-color="#e23838" />
+              </linearGradient>
+              <linearGradient id="grad2" x1="1" y1="0" x2="0" y2="0">
+                <stop offset="0%" stop-color="#e23838" />
+                <stop offset="33%" stop-color="#973999" />
+                <stop offset="67%" stop-color="#009cdf" />
+                <stop offset="100%" stop-color="#5ebd3e" />
+              </linearGradient>
+            </defs>
+            <g fill="none" stroke-linecap="round" stroke-width="16">
+              <g class="ip__track" stroke="#ddd">
+                <path d="M8,64s0-56,60-56,60,112,120,112,60-56,60-56"/>
+                <path d="M248,64s0-56-60-56-60,112-120,112S8,64,8,64"/>
+              </g>
+              <g stroke-dasharray="180 656">
+                <path class="ip__worm1" stroke="url(#grad1)" stroke-dashoffset="0" d="M8,64s0-56,60-56,60,112,120,112,60-56,60-56"/>
+                <path class="ip__worm2" stroke="url(#grad2)" stroke-dashoffset="358" d="M248,64s0-56-60-56-60,112-120,112S8,64,8,64"/>
+              </g>
+            </g>
+          </svg>
+         
+        </main>
+        <h1>Loading :)</h1>
+    </div>
 
    
     <nav>
@@ -44,7 +81,13 @@
     </nav>
 
 
-
+    <script>
+          window.addEventListener('load', function () {
+      // Hide the loader
+      var loader = document.querySelector('.loader');
+      loader.classList.add('loaded');
+    });
+    </script>
 
 
 
@@ -253,7 +296,7 @@
         <div class="row">
           <div class="col">
             <div class="testimonial">
-              <img src="https://randomuser.me/api/portraits/men/18.jpg" alt="">
+              <img src="https://mymodernmet.com/wp/wp-content/uploads/2019/09/100k-ai-faces-3.jpg" alt="">
               <div class="name">Lucas</div>
               <div class="stars">
                 <i class="fas fa-star"></i>
@@ -264,33 +307,15 @@
               </div>
 
               <p>
-                Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,
+                I recently purchased three Discord bots from Codeferno, and I am extremely satisfied. The bots are highly functional, reliable, and have greatly enhanced my server. Codeferno's team was responsive, and the bots were delivered promptly with clear instructions and free hosting! Thanks CodeFerno!
               </p>
             </div>
           </div>
 
           <div class="col">
             <div class="testimonial">
-              <img src="https://randomuser.me/api/portraits/men/51.jpg" alt="">
-              <div class="name">Full name</div>
-              <div class="stars">
-                <i class="fas fa-star"></i>
-                <i class="fas fa-star"></i>
-                <i class="fas fa-star"></i>
-                <i class="far fa-star"></i>
-                <i class="far fa-star"></i>
-              </div>
-
-              <p>
-                Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,
-              </p>
-            </div>
-          </div>
-
-          <div class="col">
-            <div class="testimonial">
-              <img src="https://randomuser.me/api/portraits/men/26.jpg" alt="">
-              <div class="name">Full name</div>
+              <img src="https://mymodernmet.com/wp/wp-content/uploads/2019/09/100k-ai-faces-4.jpg" alt="">
+              <div class="name">Mark</div>
               <div class="stars">
                 <i class="fas fa-star"></i>
                 <i class="fas fa-star"></i>
@@ -300,7 +325,25 @@
               </div>
 
               <p>
-                Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,
+                Codeferno's website exceeded my expectations! The design is sleek, user-friendly, and perfectly captures my brand. Their attention to detail and professionalism are commendable. Highly recommended!
+              </p>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="testimonial">
+              <img src="https://mymodernmet.com/wp/wp-content/uploads/2019/09/100k-ai-faces-6.jpg" alt="">
+              <div class="name">David Smith</div>
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+
+              <p>
+                Codeferno transformed my business! Their digital marketing strategies have led to increased traffic, conversions, and a stronger online presence. Their expertise is unmatched. Grateful for their help!
               </p>
             </div>
           </div>
@@ -328,69 +371,77 @@
 
 
 
+  <div class="faq-main-container">
+    <h1><span class="underlined underline-clip"><br>FAQs</span></h1>
+  
+    <div class="faqs-container">
+      <div class="faq active">
+        <h3 class="faq-title">
+          Why shouldn't we trust atoms?
+        </h3>
+        <p class="faq-text">
+          They make up everything.
+        </p>
+        <button class="faq-toggle">
+          <i class="fas fa-chevron-down"></i>
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      
+      <div class="faq">
+        <h3 class="faq-title">
+          What do you call someone with no body and no nose?
+        </h3>
+        <p class="faq-text">
+          Nobody knows.
+        </p>
+        <button class="faq-toggle">
+          <i class="fas fa-chevron-down"></i>
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      
+      <div class="faq">
+        <h3 class="faq-title">
+          What's the object-oriented way to become wealthy?
+        </h3>
+        <p class="faq-text">
+          Inheritance.
+        </p>
+        <button class="faq-toggle">
+          <i class="fas fa-chevron-down"></i>
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      
+      <div class="faq">
+        <h3 class="faq-title">
+          How many tickles does it take to tickle an octopus?
+        </h3>
+        <p class="faq-text">
+          Ten-tickles!
+        </p>
+        <button class="faq-toggle">
+          <i class="fas fa-chevron-down"></i>
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      
+      <div class="faq">
+        <h3 class="faq-title">
+          What is: 1 + 1?
+        </h3>
+        <p class="faq-text">
+          Depends on who are you asking.
+        </p>
+        <button class="faq-toggle">
+          <i class="fas fa-chevron-down"></i>
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+    </div>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+</div>
 
   </div>
 
@@ -403,15 +454,159 @@
 
 
 
+<script>
+  
+const toggles = document.querySelectorAll('.faq-toggle');
+
+toggles.forEach(toggle => {
+  toggle.addEventListener('click', () => {
+    toggle.parentNode.classList.toggle('active');
+  });
+});
+
+// SOCIAL PANEL JS
+const floating_btn = document.querySelector('.floating-btn');
+const close_btn = document.querySelector('.close-btn');
+const social_panel_container = document.querySelector('.social-panel-container');
+
+floating_btn.addEventListener('click', () => {
+  social_panel_container.classList.toggle('visible')
+});
+
+close_btn.addEventListener('click', () => {
+  social_panel_container.classList.remove('visible')
+});
+</script>
 
 
 
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--foooter-->
+
+
+<div class="footer-container">
+
+  <footer class="footer">
+    <div class="footer__addr">
+      <h1 class="footer__logo">CodeFerno</h1>
+                
+      <address>
+        New Delhi, India<br>
+            
+        <a class="footer__btn" href="mailto:example@gmail.com">Email Us</a>
+      </address>
+    </div>
+    
+    <ul class="footer__nav">
+      <li class="nav__item">
+        <h2 class="nav__title">Media</h2>
+  
+        <ul class="nav__ul">
+          <li>
+            <a href="#">Instagram</a>
+          </li>
+  
+          <li>
+            <a href="#">Twitter</a>
+          </li>
+              
+          <li>
+            <a href="#">Discord</a>
+          </li>
+        </ul>
+      </li>
+      
+      <li class="nav__item nav__item--extra">
+        <h2 class="nav__title">Navigation</h2>
+        
+        <ul class="nav__ul nav__ul--extra">
+          <li>
+            <a href="#">Jobs</a>
+          </li>
+          
+          <li>
+            <a href="#">Contact</a>
+          </li>
+          
+          <li>
+            <a href="#">Services</a>
+          </li>
+          
+          <li>
+            <a href="#">Purchase</a>
+          </li>
+          
+          <li>
+            <a href="#">Artificial Intelligence</a>
+          </li>
+          
+          <li>
+            <a href="#">IoT</a>
+          </li>
+        </ul>
+      </li>
+      
+      <li class="nav__item">
+        <h2 class="nav__title">Legal</h2>
+        
+        <ul class="nav__ul">
+          <li>
+            <a href="#">Privacy Policy</a>
+          </li>
+          
+          <li>
+            <a href="#">Terms of Service</a>
+          </li>
+          
+
+        </ul>
+      </li>
+    </ul>
+    
+    <div class="legal">
+      <p>&copy; 2023 CodeFerno. All rights reserved.</p>
+      
+
+    </div>
+  </footer>
+
+</div>
+
+
+  <script src="/home/home.js"></script>
 
   <script src="https://unpkg.com/swiper@7/swiper-bundle.min.js"></script>
 
-    <script src="/home/home.js"></script>
   </body>
 </html>
