@@ -16,6 +16,7 @@
 	--bg: hsl(var(--hue),90%,95%);
 	--fg: hsl(var(--hue),90%,5%);
 	--trans-dur: 0.3s;
+
 	font-size: calc(16px + (24 - 16) * (100vw - 320px) / (1280 - 320));
 }
 
@@ -71,7 +72,7 @@ nav ul li{
 nav ul li a{
     color: #ffffff;
     text-decoration: none;
-    font-size: 18px;
+    font-size: 17px;
     font-weight: 500;
     letter-spacing: 1px;
     padding: 8px 10px;
@@ -291,6 +292,7 @@ figure {
 }
 figure:hover {
   box-shadow: 0 14px 28px rgba(0, 0, 0, 0.25), 0 10px 10px rgba(0, 0, 0, 0.22);
+
   
 }
 figure:hover h1 {
@@ -564,7 +566,7 @@ figure figcaption button {
   line-height: 60px;
   margin-top: 15vh;
 
-  font-size: 60px;
+  font-size: 55px;
 
   color: hsl(0 0% 98%);
   line-height: 120%;
@@ -640,7 +642,7 @@ figure figcaption button {
   -webkit-animation: glow 1s ease-in-out infinite alternate;
   -moz-animation: glow 1s ease-in-out infinite alternate;
   animation: glow 1s ease-in-out infinite alternate;
-  text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #0d05ed, 0 0 40px #0d05ed, 0 0 50px #0d05ed, 0 0 60px #0d05ed, 0 0 70px #0d05ed;
+  text-shadow: 0 0 10px #fff, 0 0 3px #fff, 0 0 30px #0d05ed, 0 0 40px #0d05ed, 0 0 20px #0d05ed, 0 0 20px #0d05ed, 0 0 40px #0d05ed;
 
   }
 
@@ -696,6 +698,7 @@ figure figcaption button {
 
 .testimonials p, .name{
   color: rgb(255, 255, 255);
+  font-size: 21px;
 }
 .inner{
   max-width: 1200px;
@@ -739,7 +742,8 @@ figure figcaption button {
   
 }
 .name{
-  font-size: 20px;
+  font-size: 24px;
+  font-weight: 200;
   text-transform: uppercase;
   margin: 20px 0;
 }
@@ -852,12 +856,14 @@ figure figcaption button {
 
 .faq-title {
   margin: 0 35px 0 0;
+  font-size: 24px;
+  font-weight: 900;
 }
 
 .faq-text {
   display: none;
   margin: 30px 0 0;
-
+  font-size: 24px;
 }
 
 .faq.active .faq-text {
@@ -1001,7 +1007,7 @@ figure figcaption button {
   color: #2f2f2f;
   line-height: 0;
   margin: 0.6em 0;
-  font-size: 1rem;
+  font-size: 25px;
   padding: 0 1.3em;
 }
 
@@ -1211,3 +1217,7 @@ main {
 		stroke-dashoffset: -358;
 	}
 }
+
+
+
+

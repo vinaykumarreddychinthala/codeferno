@@ -1,0 +1,775 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather&family=Poppins:wght@300&family=Ubuntu:wght@300&display=swap');
+
+* {
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Merriweather', serif;
+  font-family: 'Poppins', sans-serif;
+  font-family: 'Ubuntu', sans-serif;;
+  
+}
+
+
+:root {
+  --color-brand-primary: hsl(var(--color-brand-primary-h), 43%, 43%);
+  --color-brand-primary-h: 251;
+  --color-brand-primary-s: 43%;
+  --color-brand-primary-l: 43%;
+  --color-brand-accent: hsl(var(--color-brand-accent-h), 96%, 61%);
+  --color-brand-accent-h: 16;
+  --color-brand-accent-s: 96%;
+  --color-brand-accent-l: 61%;
+  --color-brand-accent-bg: hsl(calc(var(--color-brand-accent-h) + 17), 100%, 96%);
+  --ratio: 1.4;
+  --s-6: calc(var(--s-5) / var(--ratio));
+  --s-5: calc(var(--s-4) / var(--ratio));
+  --s-4: calc(var(--s-3) / var(--ratio));
+  --s-3: calc(var(--s-2) / var(--ratio));
+  --s-2: calc(var(--s-1) / var(--ratio));
+  --s-1: calc(var(--s0) / var(--ratio));
+  --s0: calc(1.05rem + 0.333vw);
+  --s1: calc(var(--s0) * var(--ratio));
+  --s2: calc(var(--s1) * var(--ratio));
+  --s3: calc(var(--s2) * var(--ratio));
+  --s4: calc(var(--s3) * var(--ratio));
+  --s5: calc(var(--s4) * var(--ratio));
+  --s6: calc(var(--s5) * var(--ratio));
+  --glow-color: hsl(186 100% 69%);
+  font-size: 62.5%;
+  line-height: 1.6;
+  box-sizing: border-box;
+}
+
+html {
+    height: 100%;
+    /* background: radial-gradient(ellipse at bottom, #1B2735 0%, #090A0F 100%); */
+    background-color: #090A0F;
+    background-size: cover;
+    color: white;
+
+} 
+
+
+nav{
+    height: 80px;
+    display: flex;
+    align-items: center;
+    background-color: rgba(131, 131, 131, 0.1);
+    justify-content: space-between;
+    padding: 0px 50px 0px 100px;
+    transition: 0.5s ease;
+ 
+
+}
+
+
+
+
+nav .menu-btn i{
+    color: white;
+    font-size: 33px;
+    cursor: pointer;
+    display: none;
+}
+
+nav .logo{
+    font-size: 33px;
+    color: white;
+    font-weight: 600;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+}
+
+nav ul li{
+    margin: 0 5px;
+   
+}
+nav ul li a{
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    padding: 8px 10px;
+    border-radius: 5px; 
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+}
+
+nav ul li a:hover,
+nav ul li a.active{
+    color: #000000;
+    background: rgba(255, 255, 255, 0.9);
+}
+#click{
+    display: none;
+}
+
+
+@media (max-width: 940px){
+    nav ul{
+        position: fixed;
+        top: 80px;
+        left: -100%;
+        background: #111;
+        height: 100vh;
+        width: 100%;
+        display: block;
+        text-align: center;
+        transition: all 0.8s ease;
+        z-index: 5;
+        
+       
+    }
+
+    nav{
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 5;
+      background-color: #1e1e1e;
+    }
+    nav .menu-btn i{
+        display: block;
+    }
+
+
+    #click:checked ~ .menu-btn i:before{
+        content: "\f00d"
+    }
+
+    #click:checked ~ ul{
+        left: 0%;
+    }
+
+    nav ul li{
+        margin: 40px 0;
+    }
+
+
+    nav ul li a{
+        font-size: 20px;
+        display: block;
+    }
+
+
+
+    nav ul li a:hover,
+    nav ul li a.active{
+    color: cyan;
+    background: none;
+    }
+
+    nav .logo{
+        
+        margin-left: -10vh;
+    }
+
+    
+
+}
+
+
+@media (max-width: 300px){
+  nav .logo{
+    margin-left: -13vh;
+  }
+
+  nav .menu-btn i{
+    margin-right: -4vh;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.jobs-list-container{
+    /* max-width: 900px; */
+    margin: 20px auto;
+    max-width: 1200px;
+}
+
+
+.jobs-list-container h2{
+    font-size: 35px;
+    font-weight: 600;
+    border-left: 4px solid rgb(0, 42, 254);
+    padding-left: 20px;
+    margin-bottom: 50px;
+    color: white;
+    margin-top: 5vh;
+}
+
+.jobs-list-container .jobs{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+  
+}
+
+.jobs-list-container img{
+    width: 70px;
+}
+
+
+
+.jobs-list-container .job {
+    box-shadow: 0 4px 24px -8px rgba(2, 48, 71, 0.2);
+    padding: 24px;
+    position: relative;
+    transition: all 400ms ease;
+    background: rgb(21, 21, 21);
+    display: flex;
+    flex-direction: column;
+    border-radius: 16px;
+}
+
+
+
+.moving-glow:before, .moving-glow:after {
+	content: '';
+	position: absolute;
+    left: -4px;
+	top: -4px;
+    bottom: -2px;
+    right: -2px;
+	/* background: linear-gradient(45deg, #fb0094, #0000ff, #00ff00,#ffff00, #ff0000, #fb0094, 
+		#0000ff, #00ff00,#ffff00, #ff0000); */
+    background: linear-gradient(45deg,  #0000ff, hsl(186, 100%, 69%));
+	background-size: 400%;
+	width: calc(100% + 10px);
+	height: calc(100% + 10px);
+	z-index: -1;
+	animation: anim-moving-glow 20s linear infinite;
+    border-radius: 16px;
+}
+
+@keyframes anim-moving-glow {
+	0% {
+		background-position: 0 0;
+	}
+	50% {
+		background-position: 400% 0;
+	}
+	100% {
+		background-position: 0 0;
+	}
+}
+
+.moving-glow:after {
+	filter: blur(10px);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.jobs-list-container .open-positions{
+    position: absolute;
+    top: 40px;
+    right: 24px;
+    color: #0096FF;
+      
+}
+
+.jobs-list-container .job-title{
+    font-size: 24px;
+    padding: 10px 0;
+    margin: 0;
+    color: rgb(255, 255, 255);
+    
+}
+
+.jobs-list-container .details{
+    margin-top: 6px;
+    font-size: 14px;
+    color: rgb(169, 169, 169);
+    line-height: 1.8;
+    flex: 1;
+}
+
+.jobs-list-container .details-btn{
+    text-decoration: none;
+    border: 1px solid #ffffff;
+    color: rgb(255, 255, 255);
+    padding: 8px 16px;
+    border-radius: 8px;
+    text-align: center;
+    margin-top: 20px;
+    transition: all 400ms ease;
+    
+}
+
+
+.jobs-list-container .details-btn:hover{
+    background: #0000E7;
+    color: white;
+}
+
+
+@media (max-width: 940px){
+    .jobs-list-container .jobs{
+        max-width: 900px;
+        grid-template-columns: 1fr 1fr;
+    }
+    .jobs-list-container h2{
+        margin-top: 25vh;
+    }
+}
+
+@media (max-width: 640px){
+    .jobs-list-container .jobs{
+        grid-template-columns: 1fr;
+        max-width: 80%;
+        margin: 0 auto;
+    }
+
+    .jobs-list-container h2{
+        margin-top: 20vh;
+    }
+
+
+}
+
+
+
+.edit{
+    margin-bottom: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+.sec2{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 15vh;
+  flex-direction: row;
+
+}
+
+.sec2 h1{
+  /* padding: var(--s2) var(--s3) calc(var(--s6) * 1.8); */
+  margin: 0 calc(var(--s3) * -1);
+  color: #fff;
+  font-size: 9vh;
+  font-weight: 900;
+  text-align: center;
+}
+
+.sec2 h4{
+  text-align: center;
+  font-size: 23px;
+  margin-top: 5px;
+}
+
+
+@media only screen and (max-width: 400px) {
+  .sec2 h1{
+    font-size: 6vh;
+  }
+
+  .sec2 h4{
+    font-size: 2.5vh;
+  }
+}
+
+
+
+
+.glowing-btn {
+  position: absolute;
+  color: var(--glow-color);
+  cursor: pointer;
+  padding: 0.35em 1em;
+  border: 0.15em solid var(--glow-color);
+  border-radius: 0.45em;
+  background: none;
+  perspective: 2em;
+  font-family: "Raleway", sans-serif;
+  font-size: 3em;
+  font-weight: 900;
+  letter-spacing: 1em;
+
+  -webkit-box-shadow: inset 0px 0px 0.5em 0px var(--glow-color),
+    0px 0px 0.5em 0px var(--glow-color);
+  -moz-box-shadow: inset 0px 0px 0.5em 0px var(--glow-color),
+    0px 0px 0.5em 0px var(--glow-color);
+  box-shadow: inset 0px 0px 0.5em 0px var(--glow-color),
+    0px 0px 0.5em 0px var(--glow-color);
+  animation: border-flicker 2s linear infinite;
+
+
+  margin-top: 15vh;
+  margin-bottom: 10vh;
+  /* left: 18%; */
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+}
+/* 
+@media only screen and (max-width: 650px) {
+ .glowing-btn{
+  left: 19%;
+ }
+} */
+
+.glowing-txt {
+  float: left;
+  margin-right: -0.8em;
+  -webkit-text-shadow: 0 0 0.125em hsl(0 0% 100% / 0.3),
+    0 0 0.45em var(--glow-color);
+  -moz-text-shadow: 0 0 0.125em hsl(0 0% 100% / 0.3),
+    0 0 0.45em var(--glow-color);
+  text-shadow: 0 0 0.125em hsl(0 0% 100% / 0.3), 0 0 0.45em var(--glow-color);
+  animation: text-flicker 3s linear infinite;
+}
+
+.faulty-letter {
+  opacity: 0.5;
+  animation: faulty-flicker 2s linear infinite;
+}
+
+.glowing-btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  opacity: 0.7;
+  filter: blur(1em);
+  transform: translateY(120%) rotateX(95deg) scale(1, 0.35);
+  background: var(--glow-color);
+  pointer-events: none;
+}
+
+.glowing-btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0;
+  z-index: -1;
+  background-color: var(--glow-color);
+  box-shadow: 0 0 2em 0.2em var(--glow-color);
+  transition: opacity 100ms linear;
+}
+
+.glowing-btn:hover {
+  color: rgba(0, 0, 0, 0.8);
+  text-shadow: none;
+  animation: none;
+}
+
+.glowing-btn:hover .glowing-txt {
+  animation: none;
+}
+
+.glowing-btn:hover .faulty-letter {
+  animation: none;
+  text-shadow: none;
+  opacity: 1;
+}
+
+.glowing-btn:hover:before {
+  filter: blur(1.5em);
+  opacity: 1;
+}
+
+.glowing-btn:hover:after {
+  opacity: 1;
+}
+
+@keyframes faulty-flicker {
+  0% {
+    opacity: 0.1;
+  }
+  2% {
+    opacity: 0.1;
+  }
+  4% {
+    opacity: 0.5;
+  }
+  19% {
+    opacity: 0.5;
+  }
+  21% {
+    opacity: 0.1;
+  }
+  23% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 0.5;
+  }
+  83% {
+    opacity: 0.4;
+  }
+
+  87% {
+    opacity: 1;
+  }
+}
+
+@keyframes text-flicker {
+  0% {
+    opacity: 0.1;
+  }
+
+  2% {
+    opacity: 1;
+  }
+
+  8% {
+    opacity: 0.1;
+  }
+
+  9% {
+    opacity: 1;
+  }
+
+  12% {
+    opacity: 0.1;
+  }
+  20% {
+    opacity: 1;
+  }
+  25% {
+    opacity: 0.3;
+  }
+  30% {
+    opacity: 1;
+  }
+
+  70% {
+    opacity: 0.7;
+  }
+  72% {
+    opacity: 0.2;
+  }
+
+  77% {
+    opacity: 0.9;
+  }
+  100% {
+    opacity: 0.9;
+  }
+}
+
+@keyframes border-flicker {
+  0% {
+    opacity: 0.1;
+  }
+  2% {
+    opacity: 1;
+  }
+  4% {
+    opacity: 0.1;
+  }
+
+  8% {
+    opacity: 1;
+  }
+  70% {
+    opacity: 0.7;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@media only screen and (max-width: 400px) {
+  .glowing-btn{
+    font-size: 2em;
+    /* left: 10%; */
+  }
+}
+
+
+
+
+
+
+
+
+
+.footer-container {
+  margin: 0;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  font-size: 14px;
+  background-color: linear-gradient(from-top);
+  align-items: start;
+  margin-top: 45vh;
+}
+
+
+
+
+.footer {
+  display: flex;
+  flex-flow: row wrap;
+  padding: 30px 30px 20px 30px;
+  color: #2f2f2f;
+  background-color: #161616;
+  border-top: 1px solid #e5e5e5;
+}
+
+.footer > * {
+  flex:  1 100%;
+}
+
+.footer__addr {
+  margin-right: 1.25em;
+  margin-bottom: 2em;
+}
+
+.footer__logo {
+  font-family: 'Pacifico', cursive;
+  font-weight: 400;
+  font-size: 4rem;
+  color: white; 
+}
+
+.footer__addr h2 {
+  margin-top: 1.3em;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.nav__title {
+  font-weight: 400;
+  font-size: 15px;
+  color: white;
+}
+
+.footer address {
+  font-style: normal;
+  color: #999;
+}
+
+.footer__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 36px;
+  max-width: max-content;
+  /* background-color: rgb(33, 33, 33, 0.07); */
+  background-color: white;
+  border-radius: 100px;
+  color: #2f2f2f;
+  line-height: 0;
+  margin: 0.6em 0;
+  font-size: 25px;
+  padding: 0 1.3em;
+}
+
+.footer ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.footer li {
+  line-height: 2em;
+}
+
+.footer a {
+  text-decoration: none;
+}
+
+.footer__nav {
+  display: flex;
+  flex-flow: row wrap;
+}
+
+.footer__nav > * {
+  flex: 1 50%;
+  margin-right: 1.25em;
+}
+
+.nav__ul a {
+  color: #999;
+}
+
+.nav__ul--extra {
+  column-count: 2;
+  column-gap: 1.25em;
+}
+
+.legal {
+  display: flex;
+  flex-wrap: wrap;
+  color: #999;
+}
+  
+.legal__links {
+  display: flex;
+  align-items: center;
+
+}
+
+.heart {
+  color: #2f2f2f;
+}
+
+
+
+
+@media screen and (min-width: 24.375em) {
+  .legal .legal__links {
+    margin-left: auto;
+  }
+}
+
+@media screen and (min-width: 40.375em) {
+  .footer__nav > * {
+    flex: 1;
+  }
+  
+  .nav__item--extra {
+    flex-grow: 2;
+  }
+  
+  .footer__addr {
+    flex: 1 0px;
+  }
+  
+  .footer__nav {
+    flex: 2 0px;
+  }
+
+}
+
+
+  /* do not forget to addd margin between the embeds in services */
