@@ -325,11 +325,12 @@ nav ul li a.active{
 
 
 .jobs-list-container .details-btn:hover{
-    background: #0000E7;
+    background: #424242;
     color: white;
+    font-weight: 400;
 }
 
-
+  
 @media (max-width: 940px){
     .jobs-list-container .jobs{
         max-width: 900px;
