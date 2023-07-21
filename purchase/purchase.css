@@ -321,7 +321,7 @@ hr {
   
   /* Style the icons by setting its color and margin-top value to 20px 
   to align it properly */
-  .wrapper ul li .fa {
+  .wrapper ul li .fa, .fa-brands {
     color: #D8E2DC;
     margin-top: 0px;
     transition: all 0.5s ease;
@@ -338,7 +338,7 @@ hr {
 
   }
   
-  .wrapper ul li:hover .fa-facebook {
+  .wrapper ul li:hover .fa-brands {
     color: #3b5998;
     text-shadow: 0 0 15px #3b5998;
     transition: all 0.5s ease;

@@ -76,8 +76,8 @@
               <div class="card"><img class="card__img" src="https://images.pexels.com/photos/842876/pexels-photo-842876.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Snowy Mountains">
                 <div class="card__content">
                     <h1 class="card__header">Free Items</h1>
-                    <p class="card__text">Thank you for visiting our website! We frequently have free gifts for our amazing visitors, like you.</p><button class="card__btn">Discord <span>&rarr;</span></button> 
-                    <button class="card__btn btn2">Whatsapp <span>&rarr;</span></button>
+                    <p class="card__text">Thank you for visiting our website! We frequently have free gifts for our amazing visitors, like you.</p><button class="card__btn" onclick="openInNewTab('https://discord.gg/eKkApdvWk7')">Discord <span>&rarr;</span></button> 
+                    <button class="card__btn btn2" onclick="openInNewTab('https://wa.me/919458266340')" >Whatsapp <span>&rarr;</span></button>
                 </div>
             </div>
         </div>
@@ -85,8 +85,8 @@
             <div class="card"><img class="card__img" src="https://media.istockphoto.com/id/1192914982/photo/hand-juggling-gift-boxes-happy-birthday-christmas-holiday-abstract-giveaway-banner-concept.jpg?b=1&s=612x612&w=0&k=20&c=YyMIRKQ3r42nf_-Jutn2o_ZAWhPBwk_wMBaGVFq0ROk=" alt="Desert">
                 <div class="card__content">
                     <h1 class="card__header">Giveaways</h1>
-                    <p class="card__text">There are currently <strong>2</strong> giveaways available. Join now to win the amazing rewards!</p><button class="card__btn">Discord <span>&rarr;</span></button>
-                    <button class="card__btn btn2">Whatsapp <span>&rarr;</span></button>
+                    <p class="card__text" >There are currently <strong>2</strong> giveaways available. Join now to win the amazing rewards!</p><button class="card__btn" onclick="openInNewTab('https://discord.gg/eKkApdvWk7')">Discord <span>&rarr;</span></button>
+                    <button class="card__btn btn2" onclick="openInNewTab('https://wa.me/919458266340')">Whatsapp <span>&rarr;</span></button>
                 </div>
             </div>
         </div>
@@ -105,91 +105,98 @@
 
 
 
+  <script>
+    function openInNewTab(url) {
+      const win = window.open(url, '_blank');
+      win.focus();
+    }
+    </script>
 
 
 
 
 
-      
-<div class="footer-container">
 
-  <footer class="footer">
-    <div class="footer__addr">
-      <h1 class="footer__logo">CodeFerno</h1>
-                
-      <address>
-        New Delhi, India<br>
-            
-        <a class="footer__btn" href="mailto:example@gmail.com">Whatsapp</a>
-      </address>
-    </div>
-    
-    <ul class="footer__nav">
-      <li class="nav__item">
-        <h2 class="nav__title">Media</h2>
-  
-        <ul class="nav__ul">
-          <li>
-            <a href="#">Instagram</a>
-          </li>
-  
-          <li>
-            <a href="#">Twitter</a>
-          </li>
+  <div class="footer-container">
+
+    <footer class="footer">
+      <div class="footer__addr">
+        <h1 class="footer__logo">CodeFerno</h1>
+                  
+        <address>
+          New Delhi, India<br>
               
-          <li>
-            <a href="#">Discord</a>
-          </li>
-        </ul>
-      </li>
+          <a class="footer__btn" href="https://wa.me/919458266340" target="_blank">Whatsapp</a>
+        </address>
+      </div>
       
-      <li class="nav__item nav__item--extra">
-        <h2 class="nav__title">Navigation</h2>
-        
-        <ul class="nav__ul nav__ul--extra">
-          <li>
-            <a href="/jobs/jobs.html">Jobs</a>
-          </li>
-          
-          <li>
-            <a href="/rewards/reward.html">Rewards</a>
-          </li>
-          
-          <li>
-            <a href="/services/services.html">Services</a>
-          </li>
-          
-          <li>
-            <a href="/purchase/purchase.html">Purchase</a>
-          </li>
-          
-
-        </ul>
-      </li>
-      
-      <li class="nav__item">
-        <h2 class="nav__title">Legal</h2>
-        
-        <ul class="nav__ul">
-          <li>
-            <a href="#">Privacy Policy</a>
-          </li>
-          
-          <li>
-            <a href="#">Terms of Service</a>
-          </li>
-          
-
-        </ul>
-      </li>
-    </ul>
+      <ul class="footer__nav">
+        <li class="nav__item">
+          <h2 class="nav__title">Media</h2>
     
-    <div class="legal">
-      <p>&copy; 2023 CodeFerno. All rights reserved.</p>
+          <ul class="nav__ul">
+            <li>
+              <a href="https://www.instagram.com/codeferno/" target="_blank">Instagram</a>
+            </li>
+    
+            <li>
+              <a href="https://twitter.com/codeferno04" target="_blank">Twitter</a>
+            </li>
+                
+            <li>
+              <a href="https://discord.gg/eKkApdvWk7" target="_blank">Discord</a>
+            </li>
+          </ul>
+        </li>
+        
+        <li class="nav__item nav__item--extra">
+          <h2 class="nav__title">Navigation</h2>
+          
+          <ul class="nav__ul nav__ul--extra">
+            <li>
+              <a href="/jobs/jobs.html">Jobs</a>
+            </li>
+            
+            <li>
+              <a href="/rewards/reward.html">Rewards</a>
+            </li>
+            
+            <li>
+              <a href="/services/services.html">Services</a>
+            </li>
+            
+            <li>
+              <a href="/purchase/purchase.html">Purchase</a>
+            </li>
+            
+          </ul>
+        </li>
+        
+        <li class="nav__item">
+          <h2 class="nav__title">Legal</h2>
+          
+          <ul class="nav__ul">
+            <li>
+              <a href="/privacy_policy/PrivacyPolicy.html" target="_blank">Privacy Policy</a>
+            </li>
+            
+            <li>
+              <a href="/TOS/TermsOfService.html" target="_blank">Terms of Service</a>
+            </li>
+            
+  
+          </ul>
+        </li>
+      </ul>
       
-
-    </div>
-  </footer>
+      <div class="legal">
+        <p>&copy; 2023 CodeFerno. All rights reserved.</p>
+        
+  
+      </div>
+    </footer>
+  
+  </div>
 
     <script src="/purchase/purchase.js"></script>
   </body> 
