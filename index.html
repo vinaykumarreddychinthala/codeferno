@@ -89,9 +89,9 @@
       </label>
       <ul>
         <li><a class="active" href="#">Home</a></li>
-        <li><a href="/services/services.html">Services</a></li>
+        <!-- <li><a href="/services/services.html">Services</a></li> -->
         <li><a href="/jobs/jobs.html">Jobs</a></li>
-        <li><a href="/rewards/reward.html">Rewards</a></li><!--Make giveaways and like other stuff in this page-->
+        <!-- <li><a href="/rewards/reward.html">Rewards</a></li> -->
         <li><a href="/purchase/purchase.html">Purchase</a></li>
       </ul>
     </nav>
@@ -139,12 +139,14 @@
         <h1>We are <br> CodeFerno</h1>
 
       </div>
+      <p class="pmain">We specialize in the enhancement of businesses' online presence, strategically equipping them to thrive and excel in the dynamically evolving digital sphere of today's online marketplace.</p>
 
 
 
 
 
-      <div class="card-1">
+
+      <!-- <div class="card-1">
           <figure class="image-block fig-1">
             <h1>We Create</h1>
             <img src="https://drive.google.com/uc?export=view&id=1n-LkeptYzN16AXZi7bg7tuXcciE1_PWa" alt="" />
@@ -207,7 +209,7 @@
           </figcaption>
         </figure>
       </div>
-
+ -->
 
 
 
@@ -229,8 +231,101 @@
 
 
 
+
+
+
+  <section class="counters">
+    <div class="container3">
+      <div>
+        <!-- <i class="fab fa-youtube fa-4x"></i> -->
+        <div class="counter" data-target="18"style="text-align: center;">0</div>
+        <h3 >Clients</h3>
+      </div>
+      <div>
+        <!-- <i class="fab fa-twitter fa-4x"></i> -->
+        <div class="counter" data-target="10" style="text-align: center;">0</div>
+        <h3>Countries</h3>
+      </div>
+      <div>
+        <!-- <i class="fab fa-facebook fa-4x"></i> -->
+        <div class="counter" data-target="71" style="text-align: center;">0</div>
+        <h3>Percent Repeat Business</h3>
+      </div>
+      <div>
+        <!-- <i class="fab fa-linkedin fa-4x"></i> -->
+        <div class="counter" data-target="2000" style="text-align: center;">0</div>
+        <h3>Hours of Code</h3>
+      </div>
+    </div>
+  </section>
+
+    <hr class="center-diamond" style="margin-top: 10vh;"> 
+
+
+
+
+<script>
+  const counters = document.querySelectorAll('.counter');
+  const duration = 3000; // 3 seconds
+  const fps = 60;
+  const frameDuration = 1000 / fps;
+  
+  counters.forEach(counter => {
+    const updateCount = () => {
+      const target = +counter.getAttribute('data-target');
+      const count = +counter.innerText;
+  
+      const inc = Math.ceil(target / (duration / frameDuration));
+  
+      if (count < target) {
+        const newCount = Math.min(count + inc, target);
+        counter.innerText = newCount;
+        setTimeout(updateCount, frameDuration);
+      } else {
+        counter.innerText = target + "+"; // Add the "+" sign when the target is reached
+      }
+    };
+  
+    updateCount();
+  });
+  </script>
+
+
+
+  
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
   <div class="container">
-    <p class="container-title">This is what makes us<br><span class="underlined underline-clip">different</span> from others</p>
+    <p class="container-title">Advantages for working with<br><span class="underlined underline-clip">CodeFerno</span></p>
   
     <div class="gradient-cards">
       <div class="card">
@@ -276,8 +371,8 @@
               </radialGradient>
             </defs>
           </svg>
-          <p class="card-title">Negotiable Prices</p>
-          <p class="card-description">At our company, we pride ourselves on providing the advantage of negotiable pricing options rather than sticking to a rigid, fixed rate. This flexible approach holds immense potential for exponential benefits to you and your specific needs, ensuring a truly tailored and cost-effective solution.</p>
+          <p class="card-title">Fully-Custom Reviews</p>
+          <p class="card-description">We have professional reviewers who will analyze your business and provide positive reviews accordingly. Reviews are an excellent way to increase your business's retention rate and potentially attract a larger audience.</p>
         </div>
       </div>
 
@@ -297,8 +392,8 @@
               </radialGradient>
             </defs>
           </svg>
-          <p class="card-title">Unlimited revisions</p>
-          <p class="card-description">We are delighted to offer you unlimited revisions for the website we have created exclusively for you, completely free of charge!</p>
+          <p class="card-title">Revisions</p>
+          <p class="card-description">We offer revisions, as many sensible ones as you like. We are not like other businesses which get frustated when they hear about revisions, customer satisfaction is a must for us. We have our customer support open on almost all platforms. Revisions length depends on the business pack you choose.</p>
         </div>
       </div>
       <div class="card">
@@ -329,10 +424,31 @@
 
 
 
+  <!-- <hr class="center-diamond" style="margin-top: 15vh; margin-bottom: -10vh;"> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- 
   <div class="reviews">
-
-
-
     <div class="testimonials">
       <div class="inner">
         <h1>Our <span class="underlined underline-clip"><br>Testimonials</span></h1>
@@ -396,7 +512,14 @@
       </div>
     </div>
 
-  </div> 
+  </div>  -->
+
+
+
+
+
+
+  <hr class="center-diamond" style="margin-top: 15vh; margin-bottom: 10vh;">
 
 
 
@@ -411,6 +534,193 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <h1 class="bp"><span class="underlined underline-clip"><br>Business Packs</span></h1>
+  <style>
+    .bp{
+      text-align: center;
+      margin-bottom: 10vh;
+    }
+  </style>
+
+  <div class="background">
+    <div class="container2">
+      <div class="panel pricing-table">
+        
+        <div class="pricing-plan">
+          <img src="https://s22.postimg.cc/8mv5gn7w1/paper-plane.png" alt="" class="pricing-img">
+          <h2 class="pricing-header">Starter</h2>
+          <ul class="pricing-features">
+            <li class="pricing-features-item">Google Business Setup</li>
+            <li class="pricing-features-item">Customizable Website</li>
+            <li class="pricing-features-item">15 Professional Reviews (Fully Legal)</li>
+            <li class="pricing-features-item">Custom Domain</li>
+            <li class="pricing-features-item">Search Engine Optimization</li>
+            <li class="pricing-features-item">Medium Revisions (optional)</li>
+
+
+          </ul>
+          <span class="pricing-price">$99</span>
+          <a href="#/" class="pricing-button">Continue</a>
+        </div>
+        
+        <div class="pricing-plan">
+          <img src="https://s28.postimg.cc/ju5bnc3x9/plane.png" alt="" class="pricing-img">
+          <h2 class="pricing-header">Big scale</h2>
+          <ul class="pricing-features">
+            <li class="pricing-features-item">Google Business Setup</li>
+            <li class="pricing-features-item">Customizable Website</li>
+            <li class="pricing-features-item">75 Professional Reviews (Fully Legal)</li>
+            <li class="pricing-features-item">Custom Domain</li>
+            <li class="pricing-features-item">Search Engine Optimization</li>
+            <li class="pricing-features-item">Big Revisions (optional)</li>
+
+
+            <p style="margin-bottom: 15px;">+</p>
+            <li class="pricing-features-item">Custom Logo and banner</li>
+            <li class="pricing-features-item">Medium Scale Instagram, Youtube or Facebooks ADS</li>
+            <li class="pricing-features-item">social media account management for 1 week (optional + extendable with a small fee)</li>
+            <li class="pricing-features-item">Priority Customer Care</li>
+
+
+
+
+          </ul>
+          <span class="pricing-price"><s>$349</s></span>          <span class="pricing-price" style="margin-top: 1vh;">$249</span>
+
+          <a href="#/" class="pricing-button is-featured">Continue</a>
+        </div>
+        
+        <div class="pricing-plan">
+          <img src="https://s21.postimg.cc/tpm0cge4n/space-ship.png" alt="" class="pricing-img">
+          <h2 class="pricing-header">Enterprise</h2>
+          <ul class="pricing-features">
+            <li class="pricing-features-item">Google Business Setup</li>
+            <li class="pricing-features-item">Fully Custom Website with payment options</li>
+            <li class="pricing-features-item">150 Professional Reviews (Fully Legal)</li>
+            <li class="pricing-features-item">Custom Domain</li>
+            <li class="pricing-features-item">Search Engine Optimization</li>
+            <li class="pricing-features-item">Big Revisions (optional)</li>
+
+            <li class="pricing-features-item">Custom Logo and banner</li>
+            <li class="pricing-features-item">Large Scale Instagram , Youtube or Facebooks ADS</li>   
+            <li class="pricing-features-item">social media account management for 3 weeks (optional + extendable with a small fee)</li>
+            <li class="pricing-features-item">Priority Customer Care</li>
+
+            <p style="margin-bottom: 15px;">+</p>
+            <li class="pricing-features-item">A special person appointed to analyze your business growth</li>           
+            <li class="pricing-features-item">Online orders and payment (optional)</li>
+            <li class="pricing-features-item">Business Setup + 30 reviews on Trust Pilot (Fully legal and ethical method)</li>
+            <li class="pricing-features-item">Fully edited video showcasing your business</li>
+
+
+
+          </ul>
+          <span class="pricing-price">$499</span>
+          <a href="#/" class="pricing-button">Continue</a>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <hr class="center-diamond" style="margin-top: 15vh; margin-bottom: -5vh;">
 
 
 
@@ -422,10 +732,10 @@
     <div class="faqs-container">
       <div class="faq active">
         <h3 class="faq-title">
-          How do i buy?
+          How do i buy? What payment methods are accepted?
         </h3>
         <p class="faq-text">
-          You can purchase our products by contacting us, and rest assured that our response time is exceptionally fast. We strive to reply to your inquiries as swiftly as possible. Click <a href="/purchase/purchase.html">here</a> to contact us.
+          You can purchase our products by contacting us, and rest assured that our response time is exceptionally fast. We strive to reply to your inquiries as swiftly as possible. Click <a href="/purchase/purchase.html">here</a> to contact us. <br> We accept Crypto, Debit/Credit card, Google Pay, PhonePe and Paytm.
         </p>
         <button class="faq-toggle">
           <i class="fas fa-chevron-down"></i>
@@ -438,7 +748,7 @@
           Do i have to pay upfront?
         </h3>
         <p class="faq-text">
-          To initiate your project, a confirmation fee ranging from 1-5 dollars, depending on the size of the project, is required.
+          75% of the payment is upfront.
         </p>
         <button class="faq-toggle">
           <i class="fas fa-chevron-down"></i>
@@ -461,10 +771,10 @@
       
       <div class="faq">
         <h3 class="faq-title">
-          What is the allocated number of revisions included with the purchase of my project?
+          What is the refund policy?
         </h3>
         <p class="faq-text">
-          We offer unlimited, complimentary revisions that are valid for 10 days following project completion, starting from the moment we receive approval from the customer.
+          100% of the money will be refunded if no work has started, after the work is started, we will ask you the reason for order cancellation and we will give you the quote of the work we have done and will refund/ask money from your accordingly.
         </p>
         <button class="faq-toggle">
           <i class="fas fa-chevron-down"></i>
@@ -472,7 +782,7 @@
         </button>
       </div>
       
-      <div class="faq">
+      <!-- <div class="faq">
         <h3 class="faq-title">
           Are there any special offers available for buyers?
         </h3>
@@ -483,7 +793,7 @@
           <i class="fas fa-chevron-down"></i>
           <i class="fas fa-times"></i>
         </button>
-      </div>
+      </div> -->
     </div>
 
 </div>

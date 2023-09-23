@@ -75,7 +75,3 @@ $('.testi.owl-carousel').owlCarousel({
 
 
 
-
-
-
-
