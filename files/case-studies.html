@@ -103,22 +103,59 @@
 
 
 
-    <script type="text/javascript">
-        (function(d, t) {
-            var v = d.createElement(t), s = d.getElementsByTagName(t)[0];
-            v.onload = function() {
-              window.voiceflow.chat.load({
-                verify: { projectID: '67480248344a70b21a9b0785' },
-                url: 'https://general-runtime.voiceflow.com/',
-                versionID: 'production', 
-                voice: { 
-                  url: "https://runtime-api.voiceflow.com/" 
-                }
-              });
-            }
-            v.src = "https://cdn.voiceflow.com/widget-next/bundle.mjs"; v.type = "text/javascript"; s.parentNode.insertBefore(v, s);
-        })(document, 'script');
-      </script>
+
+    <button id="support-button" onclick="toggleSupport()">Support</button>
+    
+    <div id="support-container">
+        <h2 style="font-size: 20px;">Frequently Asked Questions</h2>
+        <label for="questions">Select a question:</label>
+        <!-- <select id="questions" onchange="showAnswer()"> -->
+        <select id="questions" onchange="showAnswer()" style="white-space: normal;">
+
+            <option value="">-- Choose a question --</option>
+            <option value="q1">Where can I contact Codeferno?</option>
+            <option value="q2">How can I book a meeting?</option>
+            <option value="q3">What services are mainly provided?</option>
+        </select>
+        <div id="answer"></div>
+    </div>
+    
+    <script>
+        function toggleSupport() {
+            var container = document.getElementById("support-container");
+            container.style.display = container.style.display === "block" ? "none" : "block";
+        }
+        
+
+
+    function showAnswer() {
+    var answers = {
+        "q1": `You can contact us on :- 
+               <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; width: max-content;">
+                   <a href="https://t.me/codeferno" target="_blank" style="display: inline-block; padding: 5px 15px; background-color: #24A1DE; color: white; border-radius: 5px; text-decoration: none; font-size: 14px;">Telegram</a>
+                   <a href="https://www.instagram.com/codeferno/" target="_blank" style="display: inline-block; padding: 5px 15px; background-color: #4c68d7; color: white; border-radius: 5px; text-decoration: none; font-size: 14px;">Instagram</a>
+                   <a href="https://www.linkedin.com/company/codeferno" target="_blank" style="display: inline-block; padding: 5px 15px; background-color: #0077B5; color: white; border-radius: 5px; text-decoration: none; font-size: 14px;">Linkedin</a>
+                   <a href="https://calendly.com/codeferno/15-minute-discussions" target="_blank" style="display: inline-block; padding: 5px 15px; background-color: #006bff; color: white; border-radius: 5px; text-decoration: none; font-size: 14px;">Calendly</a>
+               </div>`,
+        "q2": 'You can book a meeting with us on our Calendly :- <br> <a href="https://calendly.com/codeferno/15-minute-discussions" target="_blank" style="display: inline-block; padding: 5px 15px; background-color: #006bff; color: white; border-radius: 5px; text-decoration: none; font-size: 14px; margin-top: 10px;">Calendly</a>',
+        "q3": "Our main service is appointment setting, and we offer contact scraping and email sending software as our key products."
+    };
+
+    var selectedQuestion = document.getElementById("questions").value;
+    var answerDiv = document.getElementById("answer");
+
+    if (selectedQuestion && answers[selectedQuestion]) {
+        answerDiv.innerHTML = `<p>${answers[selectedQuestion]}</p>`;
+    } else {
+        answerDiv.innerHTML = "";
+    }
+
+
+}
+
+    </script>
+
+
 
     <!-- Header -->
     <header id="header" class="ex-header">
@@ -142,7 +179,7 @@
             <div class="row">
                 <div class="col-lg-12">
                     <div class="image-container-large">
-                        <img class="img-fluid" src="images/uniq.jpg" alt="alternative">
+                        <img class="img-fluid" src="/images/uniq.jpg" alt="alternative">
                     </div> <!-- end of image-container-large -->
                     <div class="text-container">
                         <h3>Business Analysis of UNIQ</h3>
