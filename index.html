@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <!-- SEO Meta Tags -->
+    <!-- <meta name="description" content="">
+    <meta name="author" content="Inovatik"> -->
+
+    <!-- OG Meta Tags to improve the way the post looks when you share the page on LinkedIn, Facebook, Google+ -->
+	<meta property="og:site_name" content="CodeFerno" /> <!-- website name -->
+	<meta property="og:site" content="https://codeferno.com" /> <!-- website link -->
+	<meta property="og:title" content="Codeferno"/> <!-- title shown in the actual shared post -->
+	<meta property="og:description" content="CodeFerno helps businesses close clients at affordable prices, with a team of 20+ members, we guarantee results to our clients." /> <!-- description shown in the actual shared post -->
+	<meta property="og:image" content="images/codeferno_pfp.jpg" /> <!-- image link, make sure it's jpg -->
+	<meta property="og:url" content="" />
+
+    <!-- Website Title -->
+    <title>Codeferno</title>
+    
+    <!-- Styles -->
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,400i,600,700,700i&display=swap" rel="stylesheet">
+    <link href="css/bootstrap.css" rel="stylesheet">
+    <link href="css/fontawesome-all.css" rel="stylesheet">
+    <link href="css/swiper.css" rel="stylesheet">
+	<link href="css/magnific-popup.css" rel="stylesheet">
+	<link href="css/styles.css" rel="stylesheet">
+	
+	<!-- Favicon  -->
+    <link rel="icon" href="images/codeferno_pfp.png">
+</head>
+<body data-spy="scroll" data-target=".fixed-top">
+    
+    <!-- Preloader -->
+	<div class="spinner-wrapper">
+        <div class="spinner">
+            <div class="bounce1"></div>
+            <div class="bounce2"></div>
+            <div class="bounce3"></div>
+        </div>
+    </div>
+    <!-- end of preloader -->
+    
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom fixed-top">
+
+        <!-- Text Logo - Use this if you don't have a graphic logo -->
+        <!-- <a class="navbar-brand logo-text page-scroll" href="index.html">Corso</a> -->
+
+        <!-- Image Logo -->
+        <a class="navbar-brand logo-image" href="index.html"><img src="images/codeferno_pfp.png" alt="alternative"></a> 
+        
+        <!-- Mobile Menu Toggle Button -->
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-awesome fas fa-bars"></span>
+            <span class="navbar-toggler-awesome fas fa-times"></span>
+        </button>
+        <!-- end of mobile menu toggle button -->
+
+        <div class="collapse navbar-collapse" id="navbarsExampleDefault">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item">
+                    <a class="nav-link page-scroll" href="#register" id="yes">HOME</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link page-scroll" href="files/case-studies.html" id="yes">CASE STUDIES</a>
+                </li>
+
+                <!-- Dropdown Menu -->          
+                <!-- <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle page-scroll" href="#date" id="navbarDropdown" role="button" aria-haspopup="true" aria-expanded="false">DATE</a>
+                    <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <a class="dropdown-item" href="article-details.html"><span class="item-text" id="yes">ARTICLE DETAILS</span></a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item" href="terms-conditions.html"><span class="item-text" id="yes">TERMS CONDITIONS</span></a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item" href="privacy-policy.html"><span class="item-text" id="yes">PRIVACY POLICY</span></a>
+                    </div>
+                </li> -->
+                <!-- end of dropdown menu -->
+
+                <!-- <li class="nav-item">
+                    <a class="nav-link page-scroll" href="#contact" id="yes">CONTACT</a>
+                </li> -->
+            </ul>
+            <!-- <span class="nav-item social-icons">
+                <span class="fa-stack">
+                    <a href="#your-link">
+                        <i class="fas fa-circle fa-stack-2x"></i>
+                        <i class="fab fa-facebook-f fa-stack-1x"></i>
+                    </a>
+                </span>
+                <span class="fa-stack">
+                    <a href="#your-link">
+                        <i class="fas fa-circle fa-stack-2x"></i>
+                        <i class="fab fa-twitter fa-stack-1x"></i>
+                    </a>
+                </span>
+            </span> -->
+        </div>
+    </nav> <!-- end of navbar -->
+    <!-- end of navigation -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <button id="support-button" onclick="toggleSupport()">Support</button>
+    
+    <div id="support-container">
+        <h2 style="font-size: 20px;">Frequently Asked Questions</h2>
+        <label for="questions">Select a question:</label>
+        <!-- <select id="questions" onchange="showAnswer()"> -->
+        <select id="questions" onchange="showAnswer()" style="white-space: normal;">
+
+            <option value="">-- Choose a question --</option>
+            <option value="q1">Where can I contact Codeferno?</option>
+            <option value="q2">How can I book a meeting?</option>
+            <option value="q3">What services are mainly provided?</option>
+        </select>
+        <div id="answer"></div>
+    </div>
+    
+    <script>
+        function toggleSupport() {
+            var container = document.getElementById("support-container");
+            container.style.display = container.style.display === "block" ? "none" : "block";
+        }
+        
+
+
+    function showAnswer() {
+    var answers = {
+        "q1": `You can contact us on :- 
+               <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; width: max-content;">
+                   <a href="https://t.me/codeferno" target="_blank" style="display: inline-block; padding: 5px 15px; background-color: #24A1DE; color: white; border-radius: 5px; text-decoration: none; font-size: 14px;">Telegram</a>
+                   <a href="https://www.instagram.com/codeferno/" target="_blank" style="display: inline-block; padding: 5px 15px; background-color: #4c68d7; color: white; border-radius: 5px; text-decoration: none; font-size: 14px;">Instagram</a>
+                   <a href="https://www.linkedin.com/company/codeferno" target="_blank" style="display: inline-block; padding: 5px 15px; background-color: #0077B5; color: white; border-radius: 5px; text-decoration: none; font-size: 14px;">Linkedin</a>
+                   <a href="https://calendly.com/codeferno/15-minute-discussions" target="_blank" style="display: inline-block; padding: 5px 15px; background-color: #006bff; color: white; border-radius: 5px; text-decoration: none; font-size: 14px;">Calendly</a>
+               </div>`,
+        "q2": 'You can book a meeting with us on our Calendly :- <br> <a href="https://calendly.com/codeferno/15-minute-discussions" target="_blank" style="display: inline-block; padding: 5px 15px; background-color: #006bff; color: white; border-radius: 5px; text-decoration: none; font-size: 14px; margin-top: 10px;">Calendly</a>',
+        "q3": "Our main service is appointment setting, and we offer contact scraping and email sending software as our key products."
+    };
+
+    var selectedQuestion = document.getElementById("questions").value;
+    var answerDiv = document.getElementById("answer");
+
+    if (selectedQuestion && answers[selectedQuestion]) {
+        answerDiv.innerHTML = `<p>${answers[selectedQuestion]}</p>`;
+    } else {
+        answerDiv.innerHTML = "";
+    }
+
+
+}
+
+    </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Header -->
+    <header id="header" class="header">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="text-container">
+                        <!-- <div class="countdown">
+                            <span id="clock"></span>
+                        </div> -->
+                        <h1>Codeferno</h1>
+                        <p class="p-large">Codeferno helps businesses get more clients by providing cold targeted contacts to businesses with a sales team, or hot leads to businesses which require it.</p>
+                        <a class="btn-solid-lg page-scroll" href="#software">SOFTWARE</a>
+                        <a class="btn-outline-lg page-scroll" href="#instructor">STRATEGY</a>
+                    </div> <!-- end of text-container -->
+                </div> <!-- end of col -->
+            </div> <!-- end of row -->
+        </div> <!-- end of container -->
+        
+        <!-- Image Slider -->
+        <div class="outer-container">
+            <div class="slider-container">
+                <div class="swiper-container image-slider-1">
+                    <div class="swiper-wrapper">
+                        
+                        <!-- Slide -->
+                        <div class="swiper-slide" >
+                            <img class="img-fluid" src="images/details-slide-1.jpg" alt="alternative">
+                        </div>
+                        <!-- end of slide -->
+
+                        <!-- Slide -->
+                        <div class="swiper-slide">
+                            <img class="img-fluid" src="images/details-slide-2.jpg" alt="alternative">
+                        </div>
+                        <!-- end of slide -->
+
+                        <!-- Slide -->
+                        <div class="swiper-slide">
+                            <img class="img-fluid" src="images/details-slide-3.jpg" alt="alternative">
+                        </div>
+                        <!-- end of slide -->
+
+                    </div> <!-- end of swiper-wrapper -->
+                    
+                    <!-- Add Arrows -->
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                    <!-- end of add arrows -->
+                    
+                </div> <!-- end of swiper-container -->
+            </div> <!-- end of slider-container -->
+        </div> <!-- end of outer-container -->
+        <!-- end of image slider -->
+
+    </header> <!-- end of header -->
+    <!-- end of header -->
+
+
+
+
+    <!-- Instructor -->
+    <div id="instructor"  class="basic-1">
+        <h1 class="new_h1">Our Solution</h1>
+        <div class="container" >
+            <div class="row">
+                <div class="col-lg-6">
+                    <img class="img-fluid" src="images/instructor.jpg" alt="alternative" style="margin-top:40px; border-radius: 20px;">
+                </div> <!-- end of col -->
+                <div class="col-lg-6">
+                    <div class="text-container">
+                        <h2>How Are We Going To Generate Hot Leads?</h2>
+                        <p>With the help of our custom-built targeted contact scraper and our experienced cold calling and outreaching team, we will take every step required to get our clients hot leads. For email marketing, we have our custom-built email sending software, for outreaching we have our custom-built strategy e-book and for cold calling we have an experienced team of cold callers.</p>
+                        <!-- <p>Teaching students all about the beste SEO techniques is something I love to do as a full-time job</p> -->
+                    </div> <!-- end of text-container -->
+                </div> <!-- end of col -->
+            </div> <!-- end of row -->
+        </div> <!-- end of container -->
+    </div> <!-- end of basic-1 -->
+    <!-- end of instructor -->
+
+
+    <!-- Description -->
+    <div id="description" class="basic-2">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <h2>Advantages Of Working With Codeferno</h2>
+                </div> <!-- end of col -->
+            </div> <!-- end of row -->
+            <div class="row">
+                <div class="col-lg-6">
+                    <ul class="list-unstyled li-space-lg first">
+                        <li class="media">
+                            <i class="bullet">1</i>
+                            <div class="media-body">
+                                <h4>We Do Not Rush Our Process</h4>
+                                <p>We keep our process slow and consistent, to ensure that the quality of leads are not affected</p>
+                            </div>
+                        </li>
+                        <li class="media">
+                            <i class="bullet">2</i>
+                            <div class="media-body">
+                                <h4>Result-Based Service</h4>
+                                <p>Our appointment setting model is result-driven, we only charge for per appointment booked </p>
+                            </div>
+                        </li>
+                        <li class="media">
+                            <i class="bullet">3</i>
+                            <div class="media-body">
+                                <h4>Delivering Extra</h4>
+                                <p>We always make sure to provide extra cold contacts whenever someone puts up an order for it</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div> <!-- end of col -->
+                <div class="col-lg-6">
+                    <ul class="list-unstyled li-space-lg second">
+                        <li class="media">
+                            <i class="bullet">4</i>
+                            <div class="media-body">
+                                <h4>Motivated Team Of Young People</h4>
+                                <p>We are a motivated team of youngsters mostly made up of college students and part-time employees</p>
+                            </div>
+                        </li>
+                        <li class="media">
+                            <i class="bullet">5</i>
+                            <div class="media-body">
+                                <h4>Affordable Prices</h4>
+                                <p>Our prices are on-par with the market price</p>
+                            </div>
+                        </li>
+                        <li class="media">
+                            <i class="bullet">6</i>
+                            <div class="media-body">
+                                <h4>Our Testimonials Speaks For Ourselves</h4>
+                                <p>We have a good amount of testimonials on our Instagram and website, which ensures our legitimacy</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div> <!-- end of col -->
+            </div> <!-- end of row -->
+        </div> <!-- end of container -->
+    </div> <!-- end of basic-2 -->
+    <!-- end of description -->
+
+
+    <!-- Students -->
+    <div class="basic-3">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="text-container">
+                        <h2>Who Would Benifit The Most From Our Service and Product?</h2>
+                        <p>Online businesses and niche local businesses would benifit the most from our services. You can contact us on our Instagram if you have questions regarding your ICP :</p>
+                        <a class="btn-solid-reg popup-with-move-anim" href="#details-lightbox">Instagram</a>
+                    </div> <!-- end of text-container -->
+                </div> <!-- end of col -->
+                <div class="col-lg-6">
+                    <img class="img-fluid" src="images/students.jpg" alt="alternative" style="border-radius: 20px;">
+                </div> <!-- end of col -->
+            </div> <!-- end of row -->
+        </div> <!-- end of container -->
+    </div> <!-- end of basic-3 -->
+    <!-- end of students -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<h2 style="text-align: center; margin-top: 80px;">Some Of Our Video Testimonials</h2>
+
+
+
+
+
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); grid-gap: 40px; margin: 60px; margin-bottom: 80px;">
+
+        <!-- Video 1 -->
+        <div style="background-color: whitesmoke; padding: 15px;">
+          <h3 style="border-bottom: 1px solid; margin: 0 0 8px 0; font-size: 18px; font-weight: 600;">John - Founder Of Learn and Earn</h3>
+          <div style="position: relative; width: 100%; padding-top: 56.25%;">
+            <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" src="https://www.youtube.com/embed/eHbFHfd6k-U?si=Qjwc-AxNkYlD5kf_" title="Pine Siskin" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+          </div>
+          <!-- <p style="margin: 12px 0 0 0;"><strong>Summary:</strong> Learn about the Pine Siskin, nature’s smallest and most social finch. You may see them arrive at your backyard bird feeders in droves in the early spring.</p> -->
+        </div>
+      
+        <!-- Video 2 -->
+        <div style="background-color: whitesmoke; padding: 15px;">
+          <h3 style="border-bottom: 1px solid; margin: 0 0 8px 0; font-size: 18px; font-weight: 600;">Varun Avashia - Co Founder of Infistack Technologies PVT. LTD</h3>
+          <div style="position: relative; width: 100%; padding-top: 56.25%;">
+            <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" src="https://www.youtube.com/embed/A5TJx8kkrfY" title="Salmon Lifecycle with Ranger Tessa" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+          </div>
+          <!-- <p style="margin: 12px 0 0 0;"><strong>Summary:</strong> From freshwater to the sea and back again. The king salmon is nature's biggest, but smallest, traveler.</p> -->
+        </div>
+      
+        <!-- Video 3 -->
+        <div style="background-color: whitesmoke; padding: 15px;">
+          <h3 style="border-bottom: 1px solid; margin: 0 0 8px 0; font-size: 18px; font-weight: 600;">Keyshawn - Co Founder and CMO of Sustain Network (formerly Hope Network)</h3>
+          <div style="position: relative; width: 100%; padding-top: 56.25%;">
+            <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" src="https://www.youtube.com/embed/VMjYgv1CeEU" title="Pacific Treefrog Calling" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+          </div>
+          <!-- <p style="margin: 12px 0 0 0;"><strong>Summary:</strong> The Pacific Treefrog id one of the few frog species that actually says “ribbit, ribbit!”</p> -->
+        </div>
+      
+      </div>
+      <!-- END OF GRID -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- 
+
+	<div id="details-lightbox" class="lightbox-basic zoom-anim-dialog mfp-hide">
+        <div class="container">
+            <div class="row">
+                <button title="Close (Esc)" type="button" class="mfp-close x-button">×</button>
+                <div class="col-lg-8">
+                    <div class="image-container">
+                        <img class="img-fluid" src="images/details-lightbox.jpg" alt="alternative">
+                    </div> 
+                </div> 
+                <div class="col-lg-4">
+                    <h3>SEO Training Course</h3>
+                    <hr>
+                    <h5>For everybody</h5>
+                    <p>The training course is dedicates to anyone passionate about the web and in need of improving their current online presence.</p>
+                    <ul class="list-unstyled li-space-lg">
+                        <li class="media">
+                            <i class="fas fa-square"></i><div class="media-body">Link building framework</div>
+                        </li>
+                        <li class="media">
+                            <i class="fas fa-square"></i><div class="media-body">Know your current position</div>
+                        </li>
+                        <li class="media">
+                            <i class="fas fa-square"></i><div class="media-body">Partnering with blogs</div>
+                        </li>
+                        <li class="media">
+                            <i class="fas fa-square"></i><div class="media-body">Naming your images</div>
+                        </li>
+                        <li class="media">
+                            <i class="fas fa-square"></i><div class="media-body">Creating good sitemaps</div>
+                        </li>
+                        <li class="media">
+                            <i class="fas fa-square"></i><div class="media-body">Writing for humans</div>
+                        </li>
+                    </ul>
+                    <a class="btn-solid-reg mfp-close page-scroll" href="#register">SIGN UP</a> <a class="btn-outline-reg mfp-close as-button" href="#screenshots">BACK</a>
+                </div> 
+            </div>
+        </div> 
+    </div>  -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Video -->
+    <div class="basic-4" id="software">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <h2>Our Custom Built Contact Scraper</h2>
+
+                    <!-- Video Preview -->
+                    <div class="image-container">
+                        <div class="video-wrapper">
+                            <a class="popup-youtube" href="https://www.youtube.com/watch?v=yTnQPwvbHIg"  data-effect="fadeIn" target="_blank">
+                                <img class="img-fluid" src="images/video.jpg" alt="alternative">
+                                <span class="video-play-button">
+                                    <span></span>
+                                </span>
+                            </a>
+                        </div> <!-- end of video-wrapper -->    
+                    </div> <!-- end of image-container -->
+                    <!-- end of video preview -->
+
+                </div> <!-- end of col -->
+            </div> <!-- end of row -->
+        </div> <!-- end of container -->
+    </div> <!-- end of basic-4 -->
+    <!-- end of video -->
+
+
+    <!-- Takeaways -->
+    <div class="cards">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <h2>What Will The Software Scrape?</h2>
+                    <p class="p-heading">These are all the information you can scrape</p>
+                </div> <!-- end of col -->
+            </div> <!-- end of row -->
+            <div class="row">
+                <div class="col-lg-12">
+
+                    <!-- Card -->
+                    <div class="card">
+                        <div class="card-image">
+                            <i class="fas fa-atom"></i>
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title">Phone Number</h4>
+                            <p>Phone number of the business</p>
+                        </div>
+                    </div>
+                    <!-- end of card -->
+
+                    <!-- Card -->
+                    <div class="card">
+                        <div class="card-image">
+                            <i class="fas fa-key"></i>
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title">Website</h4>
+                            <p>Website of the business</p>
+                        </div>
+                    </div>
+                    <!-- end of card -->
+
+
+                    <!-- Card -->
+                    <div class="card">
+                        <div class="card-image">
+                            <i class="fas fa-newspaper"></i>
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title">Socials</h4>
+                            <p>All the socials that are available, of the business</p>
+                        </div>
+                    </div>
+                    <!-- end of card -->
+
+                    <!-- Card -->
+                    <div class="card">
+                        <div class="card-image">
+                            <i class="fas fa-link"></i>
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title">Emails</h4>
+                            <p>All the emails that are available, of the business</p>
+                        </div>
+                    </div>
+                    <!-- end of card -->
+
+                    <!-- Card -->
+                    <div class="card">
+                        <div class="card-image">
+                            <i class="far fa-handshake"></i>
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title">Businesses Without a Website</h4>
+                            <p>Special feature for website development agencies</p>
+                        </div>
+                    </div>
+                    <!-- end of card -->
+
+
+                    <!-- Card -->
+                    <div class="card">
+                        <div class="card-image">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title">Others</h4>
+                            <p>Address, ratings, reviews and more</p>
+                        </div>
+                    </div>
+                    <!-- end of card -->
+                    
+                </div> <!-- end of col -->
+            </div> <!-- end of row -->
+        </div> <!-- end of container -->
+    </div> <!-- end of cards -->
+    <!-- end of takeaways -->
+
+
+    <!-- Testimonials -->
+    <div class="slider-2">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <h3>Meet Some of Our Team Members</h3>
+
+                    <!-- Text Slider -->
+                    <div class="slider-container">
+                        <div class="swiper-container text-slider">
+                            <div class="swiper-wrapper">
+                                
+                                <!-- Slide -->
+                                <div class="swiper-slide">
+                                    <div class="image-wrapper">
+                                        <img class="img-fluid" src="images/agrim_pfp.png" alt="alternative">
+                                    </div> <!-- end of image-wrapper -->
+                                    <div class="text-wrapper">
+                                        <div class="testimonial-author">Agrim Chaurasia - Founder</div>
+                                        
+                                        <div class="testimonial-text">Agrim has been in the business and related sectors for more than a year and has operated more than 2 businesses and is currently a student.</div>
+                                    </div> <!-- end of text-wrapper -->
+                                </div> <!-- end of swiper-slide -->
+                                <!-- end of slide -->
+
+                                <!-- Slide -->
+                                <div class="swiper-slide">
+                                    <div class="image-wrapper">
+                                        <img class="img-fluid" src="images/vinay_pfp.jpg" alt="alternative">
+                                    </div> <!-- end of image-wrapper -->
+                                    <div class="text-wrapper">
+                                        <div class="testimonial-author">Vinay Kumar Reddy Chinthala - Co-Founder</div>
+
+                                        <div class="testimonial-text">Vinay has a background in making softwares and Codeferno is his second venture, he is currently a student in IIT Goa.</div>
+                                    </div> <!-- end of text-wrapper -->
+                                </div> <!-- end of swiper-slide -->
+                                <!-- end of slide -->
+
+                                <!-- Slide -->
+                                <div class="swiper-slide">
+                                    <div class="image-wrapper">
+                                        <img class="img-fluid" src="images/edwin_pfp.jpg" alt="alternative">
+                                    </div> <!-- end of image-wrapper -->
+                                    <div class="text-wrapper">
+                                        <div class="testimonial-author">Edwin Adu-Mpiani - Marketing Manager</div>
+
+                                        <div class="testimonial-text">Edwin has more than 6 years of experience in content marketing and has worked alongside numerous businesses.</div>
+                                    </div> <!-- end of text-wrapper -->
+                                </div> <!-- end of swiper-slide -->
+                                <!-- end of slide -->
+
+
+
+
+                                
+                                <!-- Slide -->
+                                <div class="swiper-slide">
+                                    <div class="image-wrapper">
+                                        <img class="img-fluid" src="images/rudransh_pfp.png" alt="alternative">
+                                    </div> <!-- end of image-wrapper -->
+                                    <div class="text-wrapper">
+                                        <div class="testimonial-author">Rudransh Verma - Chief Technology Officer</div>
+
+                                        <div class="testimonial-text">Rudransh has more than 3 years of experience in programming and looks over Codeferno's entire techonological processes</div>
+                                    </div> <!-- end of text-wrapper -->
+                                </div> <!-- end of swiper-slide -->
+                                <!-- end of slide -->
+
+           
+
+                            </div> <!-- end of swiper-wrapper -->
+                            
+                            <!-- Add Arrows -->
+                            <div class="swiper-button-next"></div>
+                            <div class="swiper-button-prev"></div>
+                            <!-- end of add arrows -->
+
+                        </div> <!-- end of swiper-container -->
+                    </div> <!-- end of slider-container -->
+                    <!-- end of text slider -->
+
+                </div> <!-- end of col -->
+            </div> <!-- end of row -->
+        </div> <!-- end of container -->
+    </div> <!-- end of slider-2 -->
+    <!-- end of testimonials -->
+
+
+    <!-- Date -->
+    <div id="date" class="basic-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="text-container">
+                        <h2>Case Studies</h2>
+                        <p>We have provided the case studies of some of our past clients, this would enable our new clients in knowing more about how we work</p>
+                        <a class="btn-solid-lg page-scroll" href="/web/files/case-studies.html">Case Studies</a>
+                    </div> <!-- end of text-container -->
+                </div> <!-- end of col -->
+            </div> <!-- end of row -->
+        </div> <!-- end of container -->
+    </div> <!-- end of basic-5 -->
+    <!-- end of date -->
+
+
+
+
+
+    <!-- Footer -->
+    <div class="footer" style="margin-top: 100px;">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="footer-col first">
+                        <h5>About Codeferno</h5>
+                        <p class="p-small">Codeferno helps businesses and individuals close more clients through multiple solutions</p>
+                    </div>
+                </div> <!-- end of col -->
+                <div class="col-md-3">
+                    <div class="footer-col second">
+                        <h5>Links</h5>
+                        <ul class="list-unstyled li-space-lg p-small">
+                            <li class="media">
+                                <i class="fas fa-square"></i>
+                                <div class="media-body"><a href="https://docs.google.com/document/d/e/2PACX-1vTFgvLmOCg6OCPYG94W-DAtbwuPeuJsFd1EpF0mKSc76SQpBgqCDdt04Z4ZTYHOJ8SBKkVJKcNRYs59/pub" target="_blank">Terms & Conditions</a></div>
+                            </li>
+                            <li class="media">
+                                <i class="fas fa-square"></i>
+                                <div class="media-body"><a href="https://docs.google.com/document/d/e/2PACX-1vQ70V2-Oa5APfdckEV_Fcan8W2waYENEwe_oEDAzo_l7TPoDDCoK2rVk68P5At5n4TbYu8xC8wa3_pw/pub" target="_blank">Privacy Policy</a></div>
+                            </li>
+                            <li class="media">
+                                <i class="fas fa-square"></i>
+                                <div class="media-body"><a href="/web/files/case-studies.html">Case Studies</a></div>
+                            </li>
+                        </ul>
+                    </div>
+                </div> <!-- end of col -->
+
+                <div class="col-md-3">
+                    <div class="footer-col fourth">
+                        <h5>Social Media</h5>
+                        <p class="p-small">For news & updates follow us</p>
+             
+
+       
+                        <a href="https://www.instagram.com/codeferno/" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/company/codeferno" target="_blank">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+
+                    </div> 
+                </div> <!-- end of col -->
+            </div> <!-- end of row -->
+        </div> <!-- end of container -->
+    </div> <!-- end of footer -->  
+    <!-- end of footer -->
+
+
+    <!-- Copyright -->
+    <div class="copyright">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <p class="p-small">Copyright © 2025 Codeferno and Respective Template Owner - All Rights Reserved</p>
+                </div> <!-- end of col -->
+            </div> <!-- enf of row -->
+        </div> <!-- end of container -->
+    </div> <!-- end of copyright --> 
+    <!-- end of copyright -->
+    
+    	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Scripts -->
+    <script src="js/jquery.min.js"></script> <!-- jQuery for Bootstrap's JavaScript plugins -->
+    <script src="js/popper.min.js"></script> <!-- Popper tooltip library for Bootstrap -->
+    <script src="js/bootstrap.min.js"></script> <!-- Bootstrap framework -->
+    <script src="js/jquery.easing.min.js"></script> <!-- jQuery Easing for smooth scrolling between anchors -->
+    <script src="js/jquery.countdown.min.js"></script> <!-- The Final Countdown plugin for jQuery -->
+    <script src="js/swiper.min.js"></script> <!-- Swiper for image and text sliders -->
+    <script src="js/jquery.magnific-popup.js"></script> <!-- Magnific Popup for lightboxes -->
+    <script src="js/validator.min.js"></script> <!-- Validator.js - Bootstrap plugin that validates forms -->
+    <script src="js/scripts.js"></script> <!-- Custom scripts -->
+
+
+
+
+
+
+
+
+</body>
+</html>
