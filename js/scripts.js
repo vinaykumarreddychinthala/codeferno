@@ -64,7 +64,7 @@
     /* Image Slider 2 - Swiper */
     var imageSliderOne = new Swiper('.image-slider-1', {
         autoplay: {
-            delay: 6000,
+            delay: 10000,
             disableOnInteraction: false
 		},
         loop: true,
