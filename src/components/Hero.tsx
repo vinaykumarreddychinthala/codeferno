@@ -34,7 +34,7 @@ const Hero = () => {
 
             {/* Buttons */}
             <div className="flex flex-col sm:flex-row gap-4">
-             <a href="https://calendly.com/codeferno/15-minute-discussions">
+             <a target="blank" href="https://calendly.com/codeferno/15-minute-discussions">
               <Button
                 size="lg"
                 className="px-8 py-6 bg-gray-900 text-white hover:bg-gray-800 dark:bg-white dark:text-black dark:hover:bg-gray-200"

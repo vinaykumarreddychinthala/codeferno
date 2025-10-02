@@ -48,7 +48,7 @@ const Footer = () => {
                 </a>
               </li>
               <li>
-                <a
+                <a target='blank'
                   href="https://docs.google.com/document/d/1_QrrNK0TZvLXJZh3BXx-bZXKVnRuifZdJ3mNcCfRMoc/edit?usp=sharing"
                   className="text-gray-700 dark:text-gray-400 hover:text-crypto-purple transition-colors text-sm"
                 >

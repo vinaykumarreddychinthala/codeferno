@@ -21,8 +21,8 @@ const CTA = () => {
 
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-4 animate-fade-in" style={{ animationDelay: '0.4s' }}>
-            <a href="https://calendly.com/codeferno/15-minute-discussions
-">
+            <a href="https://calendly.com/codeferno/15-minute-discussions 
+" target="blank">
             <Button size="lg" className="bg-crypto-purple hover:bg-crypto-dark-purple text-white px-8 py-6">
               Schedule a Call with Us
 

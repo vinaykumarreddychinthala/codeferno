@@ -2,35 +2,21 @@ import { useState, useEffect, useRef } from "react";
 
 // Sample team data
 const teamMembers = [
+   {
+    name: "Agrim Chaurasia",
+    role: "Founder",
+    description: "Agrim has been in the business and related sectors for more than a year and has operated more than 2 businesses and is currently a student.",
+    avatar: "founder.jpg",
+  },
   {
     name: "Vinay Kumar Reddy Chinthala",
     role: "Co-Founder",
     description: "Vinay has a background in making softwares and Codeferno is his second venture, he is currently a student in IIT Goa.",
     avatar: "vinay_pfp.jpg",
   },
-  {
-    name: "Agrim Chaurasia",
-    role: "Founder",
-    description: "Agrim has been in the business and related sectors for more than a year and has operated more than 2 businesses and is currently a student.",
-    avatar: "founder.jpg",
-  },
+ 
 
-//   
-// alternative
-// Krishna Praneeth - Lead Marketer
-// Krishna has worked with numerous businesses and has more than 5 years of experience in marketing.
-// alternative
-// Agrim Chaurasia - Founder
-// 
-// alternative
-// Vinay Kumar Reddy Chinthala - Co-Founder
-// Vinay has a background in making softwares and Codeferno is his second venture, he is currently a student in IIT Goa.
-// alternative
-// Krishna Praneeth - Lead Marketer
-// Krishna has worked with numerous businesses and has more than 5 years of experience in marketing.
-// alternative
-// Agrim Chaurasia - Founder
-// Agrim has been in the business and related sectors for more than a year and has operated more than 2 businesses and is currently a student.
+
   {
     name: "Ikaka-Abasi Samuel Ntuen",
     role: "Sales Head",
