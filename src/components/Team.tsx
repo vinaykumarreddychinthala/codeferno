@@ -23,12 +23,7 @@ const teamMembers = [
     description: "Ikaka-Abasi Samuel Ntuen has been working with us for more than a year and has prior experience in sales and marketing.",
     avatar: "1000143936.jpg",
   },
-  {
-    name: "Fritz Ngomba Kobbie",
-    role: "Outreach Manager",
-    description: "Fritz has over 2 years of experience in outreach and currently leads our outbound operations.",
-    avatar: "4th guy.jpeg",
-  },
+
 ];
 
 const Team = () => {
