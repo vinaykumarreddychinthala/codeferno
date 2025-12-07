@@ -72,7 +72,7 @@ export default function CodefernoWidget({ isOpen, setIsOpen }) {
         } else if (question === "What services are mainly provided?") {
             botReply = {
                 sender: "bot",
-                text: "Our main service is appointment setting, and we also provide contact scraping and email sending software as our key products.",
+                text: "We primarily offer appointment-setting as a service, but we’re also open to long-term, in-house marketing partnerships with medium to large companies, as well as sales team training engagements. We don't accept commission-based offers.",
             }
         }
 
