@@ -61,7 +61,7 @@ const Footer = () => {
 
         <div className="border-t border-gray-200 dark:border-white/10 pt-4 text-center transition-colors duration-300">
           <p className="text-gray-700 dark:text-gray-400 text-sm transition-colors duration-300">
-            &copy; 2025 Codeferno - All Rights Reserved.
+            &copy; 2026 Codeferno - All Rights Reserved.
           </p>
         </div>
       </div>
