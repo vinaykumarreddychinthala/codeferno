@@ -14,15 +14,7 @@ const teamMembers = [
     description: "Vinay has a background in making softwares and Codeferno is his second venture, he is currently a student in IIT Goa.",
     avatar: "vinay_pfp.jpg",
   },
- 
 
-
-  {
-    name: "Ikaka-Abasi Samuel Ntuen",
-    role: "Sales Head",
-    description: "Ikaka-Abasi Samuel Ntuen has been working with us for more than a year and has prior experience in sales and marketing.",
-    avatar: "1000143936.jpg",
-  },
 
 ];
 
@@ -56,7 +48,7 @@ const Team = () => {
         {/* Section header */}
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white transition-colors duration-300">
-            Meet Our Team
+            Meet The Founders
           </h2>
           
         </div>
