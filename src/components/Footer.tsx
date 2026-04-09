@@ -14,14 +14,7 @@ const Footer = () => {
               Codeferno helps businesses close more clients by booking more appointments for them.
             </p>
             <div className="flex space-x-3">
-              <a
-                href="https://www.instagram.com/codeferno/"
-                target="_blank"
-                className="text-gray-700 dark:text-gray-400 hover:text-crypto-purple transition-colors"
-              >
-                <Instagram className="h-5 w-5" />
-                <span className="sr-only">Instagram</span>
-              </a>
+
               <a
                 href="https://www.linkedin.com/company/codeferno/"
                 target="_blank"
