@@ -43,9 +43,7 @@ export default function CodefernoWidget({ isOpen, setIsOpen }) {
                             <a href="https://www.linkedin.com/company/codeferno/" target="_blank" className="flex items-center gap-2 text-blue-400 hover:underline">
                                 <FiLinkedin /> LinkedIn
                             </a>
-                            <a href="https://www.instagram.com/codeferno/" target="_blank" className="flex items-center gap-2 text-pink-400 hover:underline">
-                                <FiInstagram /> Instagram
-                            </a>
+
                             <a href="https://calendly.com/codeferno/15-minute-discussions" target="_blank" className="flex items-center gap-2 text-green-400 hover:underline">
                                 <FiCalendar /> Calendly
                             </a>
