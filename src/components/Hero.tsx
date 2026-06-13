@@ -47,17 +47,17 @@ const Hero = () => {
             {/* Stats */}
             <div className="mt-8 flex items-center space-x-6">
               <div>
-                <p className="text-2xl font-bold">$200k+</p>
+                <p className="text-2xl font-bold">$500k+</p>
                 <p className="text-sm text-gray-600 dark:text-gray-400">Revenue Generated</p>
               </div>
               <div className="h-12 w-px bg-gray-400 dark:bg-gray-600"></div>
               <div>
-                <p className="text-2xl font-bold">10+</p>
+                <p className="text-2xl font-bold">12+</p>
                 <p className="text-sm text-gray-600 dark:text-gray-400">Clients</p>
               </div>
               <div className="h-12 w-px bg-gray-400 dark:bg-gray-600"></div>
               <div>
-                <p className="text-2xl font-bold">8</p>
+                <p className="text-2xl font-bold">6</p>
                 <p className="text-sm text-gray-600 dark:text-gray-400">Countries</p>
               </div>
             </div>
