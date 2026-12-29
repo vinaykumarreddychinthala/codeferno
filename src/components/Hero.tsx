@@ -1,133 +1,105 @@
-import { ArrowRight, ArrowUpRight, ChevronRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Link } from "react-router-dom";
+import { motion, useReducedMotion } from "framer-motion";
+import OutboundFootprint from "./OutboundFootprint";
 
 const Hero = () => {
+  const prefersReducedMotion = useReducedMotion();
+
   return (
-   <section className="relative min-h-screen flex flex-col justify-center transition-colors duration-300
-                    bg-[#FAF6ED] text-gray-900 dark:bg-black dark:text-white">
-      <div className="container mx-auto px-4 py-20">
-        <div className="flex flex-col lg:flex-row items-center">
-          {/* Left text */}
-          <div className="lg:w-1/2">
-            {/* Tag */}
-            <div className="inline-flex items-center rounded-full px-4 py-1.5 mb-6 border transition-colors
-                            border-gray-300 dark:border-white/20
-                            bg-white/50 dark:bg-black/50">
-                              <span className="text-xs mr-1">Find
-</span>
-              <span className="text-xs font-medium mr-1 text-blue-500">Qualified Prospects</span>
-              <span className="text-xs">For Your Business
-</span>
-              <ChevronRight className="h-4 w-4 ml-1" />
+    <section className="relative min-h-screen flex items-center pt-28 pb-16 overflow-hidden bg-[#F6F4EF] dark:bg-[#090B10] bg-grid-architectural transition-colors duration-300">
+      <div className="container mx-auto px-4 max-w-6xl relative z-10">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+          {/* Left Editorial Copy */}
+          <motion.div
+            initial={prefersReducedMotion ? false : { opacity: 0, y: 18 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
+            className="lg:col-span-5 space-y-6"
+          >
+            {/* Eyebrow badge */}
+            <div className="inline-flex items-center gap-2.5 rounded-full px-3.5 py-1.5 border border-[#E4E0D8] dark:border-white/10 bg-white/80 dark:bg-white/5 backdrop-blur-md shadow-sm">
+              <span className="flex h-2 w-2 rounded-full bg-emerald-500" />
+              <span className="font-mono text-[11px] uppercase tracking-wider font-medium text-[#5A606D] dark:text-slate-300">
+                B2B Outbound &amp; Appointment Setting
+              </span>
             </div>
 
-            {/* Heading */}
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
-             Filling Your Calendar with Sales-Ready Appointments
+            {/* Headline */}
+            <h1 className="text-4xl sm:text-5xl font-extrabold tracking-[-0.035em] leading-[1.06] text-[#111317] dark:text-white">
+              Sales-ready meetings with{" "}
+              <span className="font-serif italic font-normal text-blue-600 dark:text-blue-400">
+                verified
+              </span>{" "}
+              decision-makers.
             </h1>
 
-            {/* Sub text */}
-            <p className="text-lg mb-8 max-w-lg">
-              Codeferno delivers reliable, sales-ready appointments, helping you focus on building relationships and closing deals.
+            {/* Subtext */}
+            <p className="text-base sm:text-lg leading-relaxed text-[#5A606D] dark:text-slate-300 max-w-xl">
+              CodeFerno builds private outbound pipelines for B2B businesses. Using targeted cold
+              emails, LinkedIn, and Reddit—backed by manual human QA—we put exclusive,
+              budget-qualified prospects directly onto your calendar.
             </p>
 
-            {/* Buttons */}
-            <div className="flex flex-col sm:flex-row gap-4">
-             <a target="blank" href="https://calendly.com/codeferno/15-minute-discussions">
-              <Button
-                size="lg"
-                className="px-8 py-6 bg-gray-900 text-white hover:bg-gray-800 dark:bg-white dark:text-black dark:hover:bg-gray-200"
+            {/* Primary & Secondary CTAs */}
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-1">
+              <a
+                href="https://calendly.com/codeferno/15-minute-discussions"
+                target="_blank"
+                rel="noopener noreferrer"
               >
-                Get Started
-                <ArrowRight className="ml-2 h-5 w-5" />
-              </Button></a>
+                <Button
+                  size="lg"
+                  className="w-full sm:w-auto h-12 px-7 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold shadow-[0_10px_28px_-6px_rgba(37,99,235,0.45)] transition-all"
+                >
+                  Book a 15-Min Discovery
+                  <ArrowRight className="ml-2 h-4 w-4" />
+                </Button>
+              </a>
+
+              <a href="#how-it-works">
+                <Button
+                  variant="outline"
+                  size="lg"
+                  className="w-full sm:w-auto h-12 px-6 rounded-xl border-[#D8D3C8] dark:border-white/15 bg-white/70 dark:bg-white/5 text-[#111317] dark:text-white hover:bg-white dark:hover:bg-white/10 font-medium"
+                >
+                  See Our Process
+                </Button>
+              </a>
             </div>
 
-            {/* Stats */}
-            <div className="mt-8 flex items-center space-x-6">
+            {/* Proof Metrics Bar */}
+            <div className="pt-6 border-t border-[#E4E0D8] dark:border-white/10 grid grid-cols-3 gap-4 sm:gap-6 max-w-lg">
               <div>
-                <p className="text-2xl font-bold">$500k+</p>
-                <p className="text-sm text-gray-600 dark:text-gray-400">Revenue Generated</p>
+                <p className="font-mono text-2xl sm:text-3xl font-bold tracking-tight text-[#111317] dark:text-white">
+                  $500K+
+                </p>
+                <p className="text-xs sm:text-sm text-[#5A606D] dark:text-slate-400 mt-0.5">
+                  Client Revenue Impact
+                </p>
               </div>
-              <div className="h-12 w-px bg-gray-400 dark:bg-gray-600"></div>
               <div>
-                <p className="text-2xl font-bold">12+</p>
-                <p className="text-sm text-gray-600 dark:text-gray-400">Clients</p>
+                <p className="font-mono text-2xl sm:text-3xl font-bold tracking-tight text-[#111317] dark:text-white">
+                  12+
+                </p>
+                <p className="text-xs sm:text-sm text-[#5A606D] dark:text-slate-400 mt-0.5">
+                  B2B Partners Served
+                </p>
               </div>
-              <div className="h-12 w-px bg-gray-400 dark:bg-gray-600"></div>
               <div>
-                <p className="text-2xl font-bold">6</p>
-                <p className="text-sm text-gray-600 dark:text-gray-400">Countries</p>
+                <p className="font-mono text-2xl sm:text-3xl font-bold tracking-tight text-[#111317] dark:text-white">
+                  8
+                </p>
+                <p className="text-xs sm:text-sm text-[#5A606D] dark:text-slate-400 mt-0.5">
+                  Active Countries
+                </p>
               </div>
             </div>
-          </div>
+          </motion.div>
 
-          {/* Right image */}
-          <div className="lg:w-1/2 mt-12 lg:mt-0">
-            <div className="relative max-w-md mx-auto">
-              <img
-                src="heroimg2.jpg"
-                alt="Trading platform dashboard"
-                className="rounded-xl shadow-xl border transition-colors border-gray-300 dark:border-white/20"
-              />
-
-              {/* Floating Card: Top-left */}
-              <div className="absolute -left-6 -top-6 rounded-lg p-4 border shadow-lg backdrop-blur-md transition-colors
-                              bg-white/80 dark:bg-black/80
-                              border-gray-300 dark:border-white/20">
-                <div className="flex items-center space-x-3">
-                  <div className="h-10 w-10 rounded-full flex items-center justify-center bg-gray-200 dark:bg-gray-700">
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      className="h-6 w-6 text-black dark:text-white"
-                      fill="none"
-                      viewBox="0 0 24 24"
-                      stroke="currentColor"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth={2}
-                        d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
-                      />
-                    </svg>
-                  </div>
-                  <div>
-                    <p className="text-xs text-gray-600 dark:text-gray-400">Lead Type</p>
-                    <p className="text-lg font-bold">Exclusive</p>
-                  </div>
-                </div>
-              </div>
-
-              {/* Floating Card: Bottom-right */}
-              <div className="absolute -right-6 -bottom-6 rounded-lg p-4 border shadow-lg backdrop-blur-md transition-colors
-                              bg-black/80 dark:bg-white/80
-                              border-gray-300 dark:border-white/20">
-                <div className="flex items-center space-x-3">
-                  <div className="h-10 w-10 rounded-full flex items-center justify-center bg-green-400/30 dark:bg-green-600/30">
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      className="h-6 w-6 text-green-600 dark:text-green-500"
-                      fill="none"
-                      viewBox="0 0 24 24"
-                      stroke="currentColor"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth={2}
-                        d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"
-                      />
-                    </svg>
-                  </div>
-                  <div>
-                    <p className="text-xs text-gray-500 ">Avg Traffic Increase</p>
-                    <p className="text-lg font-bold text-green-600 dark:text-green-500">+5%</p>
-                  </div>
-                </div>
-              </div>
-            </div>
+          {/* Right Side: Flow Diagram + Dotted Map Section */}
+          <div className="lg:col-span-7">
+            <OutboundFootprint />
           </div>
         </div>
       </div>

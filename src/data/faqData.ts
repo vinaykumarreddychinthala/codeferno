@@ -1,26 +1,31 @@
 export const faqItems = [
   {
-    question: "How is a lead considered qualified?",
-    answer: "We consider a lead qualified when they are legitimate, relevant to our client's requirements, and financially capable of moving forward."
+    question: "How does CodeFerno define a qualified lead?",
+    answer:
+      "A prospect is counted as qualified only when they are a verified, legitimate decision-maker matching your ICP requirements and possessing the budget and intent to move forward.",
   },
   {
-    question: "What happens if I believe a lead is not qualified, but your assessment differs?",
-    answer: "If you believe a lead is not qualified and provide valid reasons, we typically do not count it as qualified. That said, we believe in a fair process, and both perspectives are reviewed before a final decision is made."
+    question: "What if I disagree on whether a booked lead was qualified?",
+    answer:
+      "If you believe an appointment didn't meet our agreed criteria and share valid context, we generally exclude it from your qualified count. We review both sides transparently before finalizing.",
   },
   {
-    question: "How long does it usually take to book one appointment?",
-    answer: "It could take anywhere from a few days, to a month, depending upon the niche and requirements."
+    question: "How quickly do appointments start landing on our calendar?",
+    answer:
+      "Depending on your niche complexity and regional targeting, initial onboarding takes a few days to two weeks, with qualified appointments typically arriving within days to a month.",
   },
   {
-    question: "Do you also handle the closing part?",
-    answer: "No."
+    question: "Do you close deals or work on commission-only models?",
+    answer:
+      "We specialize strictly in building pipelines and booking qualified sales meetings—you handle closing. We do not accept commission-only engagements, though we are open to long-term in-house marketing partnerships and sales team training.",
   },
   {
-    question: "What countries/regions are the leads from mostly?",
-    answer: "Most of the leads we obtain and qualify are from North America, Europe and Middle East."
+    question: "Which regions do you cover?",
+    answer:
+      "Most of our active outbound pipelines target qualified B2B buyers across North America, Europe (including the Netherlands, France, and the UK), and the Middle East.",
   },
   {
-    question: "What payment methods are accepted?",
-    answer: "Bank Transfer, Wise, Crypto and UPI."
-  }
+    question: "What payment methods do you accept?",
+    answer: "We support Bank Transfers, Wise, Crypto, and UPI for seamless international billing.",
+  },
 ];

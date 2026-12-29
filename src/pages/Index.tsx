@@ -8,7 +8,6 @@ import Testimonials from '@/components/Testimonials';
 import FAQ from '@/components/FAQ';
 import CTA from '@/components/CTA';
 import Footer from '@/components/Footer';
-import ScrollToTop from '@/components/ScrollToTop';
 import useScrollAnimation from '@/utils/useScrollAnimation';
 import CodefernoWidget from '@/components/CodefernoWidget';
 import Team from '@/components/Team';
@@ -27,8 +26,8 @@ const [isOpen, setIsOpen] = useState(false)
       <Features />
       <HowItWorks />
       <Testimonials />
+      <Team />
       <FAQ />
-      <Team/>
       <CTA />
       <Footer />
       <CodefernoWidget  isOpen={isOpen} setIsOpen={setIsOpen} />

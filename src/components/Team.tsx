@@ -1,107 +1,87 @@
-import { useState, useEffect, useRef } from "react";
+import { Tilt3DCard } from "./Tilt3DCard";
 
-// Sample team data
 const teamMembers = [
-   {
+  {
     name: "Agrim Chaurasia",
-    role: "Founder",
-    description: "Agrim has been in the business and related sectors for more than a year and has operated more than 2 businesses and is currently a student.",
-    avatar: "founder.jpg",
+    role: "CEO",
+    tag: "STRATEGY & OPERATIONS",
+    description:
+      "Agrim brings hands-on entrepreneurial experience across multiple ventures, leading client partnerships, offer positioning, and campaign delivery at CodeFerno.",
+    avatar: "/founder.jpg",
+    imageClass: "object-top",
   },
   {
     name: "Vinay Kumar Reddy Chinthala",
-    role: "Co-Founder",
-    description: "Vinay has a background in making softwares and Codeferno is his second venture, he is currently a student in IIT Goa.",
-    avatar: "vinay_pfp.jpg",
+    role: "COO",
+    tag: "SYSTEMS & ENGINEERING · IIT GOA",
+    description:
+      "Currently studying at IIT Goa, Vinay pairs a strong technical background with a passion for business—researching and building streamlined workflows that help companies scale.",
+    avatar: "/vinay_3.jpeg",
+    imageClass: "object-top scale-140 origin-top",
   },
-
-
 ];
 
 const Team = () => {
-  const [currentIndex, setCurrentIndex] = useState(0);
-  const autoPlayRef = useRef<NodeJS.Timeout | null>(null);
-
-  const nextSlide = () => {
-    setCurrentIndex((prev) => (prev + 1) % teamMembers.length);
-  };
-
-  useEffect(() => {
-    autoPlayRef.current = setInterval(() => nextSlide(), 4000);
-    return () => autoPlayRef.current && clearInterval(autoPlayRef.current);
-  }, []);
-
-  const goToSlide = (index: number) => setCurrentIndex(index);
-
   return (
-    <section className="py-24 relative overflow-hidden transition-colors duration-300 bg-[#F3F0E6] dark:bg-gradient-to-b dark:from-crypto-blue dark:to-[#12141C]">
-      {/* Background elements */}
-      <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute top-1/3 left-1/4 w-72 h-72 bg-crypto-purple/10 rounded-full filter blur-3xl animate-pulse-slow"></div>
-        <div
-          className="absolute bottom-1/3 right-1/4 w-96 h-96 bg-crypto-light-purple/10 rounded-full filter blur-3xl animate-pulse-slow"
-          style={{ animationDelay: "1.5s" }}
-        ></div>
-      </div>
-
-      <div className="container mx-auto px-4 relative z-10">
-        {/* Section header */}
-        <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white transition-colors duration-300">
-            Meet The Founders
-          </h2>
-          
+    <section
+      id="about"
+      className="py-24 sm:py-28 bg-[#EFECE5] dark:bg-[#0D1017] border-t border-[#E4E0D8] dark:border-white/5 transition-colors duration-300"
+    >
+      <div className="container mx-auto px-4 max-w-6xl">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+          <div className="space-y-3 max-w-2xl">
+            <span className="font-mono text-xs uppercase tracking-[0.18em] text-blue-600 dark:text-blue-400 font-semibold">
+              About Us
+            </span>
+            <h2 className="text-3xl sm:text-4xl lg:text-[2.75rem] font-extrabold tracking-tight text-[#111317] dark:text-white">
+              Meet the{" "}
+              <span className="font-serif italic font-normal text-blue-600 dark:text-blue-400">
+                founders
+              </span>{" "}
+              behind the pipeline.
+            </h2>
+          </div>
+          <p className="text-sm sm:text-base text-[#5A606D] dark:text-slate-400 max-w-md">
+            Supported by a 10+ person research and outbound execution team committed to accountable
+            B2B growth.
+          </p>
         </div>
 
-        {/* Carousel */}
-        <div
-          className="relative overflow-hidden max-w-4xl mx-auto"
-          onMouseEnter={() => autoPlayRef.current && clearInterval(autoPlayRef.current)}
-          onMouseLeave={() =>
-            (autoPlayRef.current = setInterval(() => nextSlide(), 5000))
-          }
-        >
-          <div
-            className="flex transition-transform duration-500 ease-out"
-            style={{ transform: `translateX(-${currentIndex * 100}%)` }}
-          >
-            {teamMembers.map((member, index) => (
-              <div key={index} className="min-w-full px-4">
-                <div className="bg-white dark:bg-white/5 border border-gray-200 dark:border-white/10 rounded-xl p-8 md:p-10 text-center transition-colors duration-300">
-                  <img
-                    src={member.avatar}
-                    alt={member.name}
-                    className="w-24 h-24 rounded-full mx-auto mb-4 border-2 border-crypto-purple object-cover"
-                  />
-                  <h3 className="text-xl font-semibold text-gray-900 dark:text-white mb-2 transition-colors duration-300">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-7 perspective-1200">
+          {teamMembers.map((member) => (
+            <Tilt3DCard
+              key={member.name}
+              maxTilt={6}
+              className="rounded-3xl bg-white dark:bg-[#131823] border border-[#E4E0D8] dark:border-white/10 p-7 sm:p-9 shadow-[0_12px_36px_rgba(17,19,23,0.05)] dark:shadow-[0_12px_36px_rgba(0,0,0,0.4)]"
+            >
+              <div className="preserve-3d flex flex-col sm:flex-row items-start sm:items-center gap-6">
+                <div className="relative shrink-0 translate-z-6">
+                  <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-full overflow-hidden border-2 border-blue-600/30 dark:border-blue-400/30 ring-4 ring-blue-600/5 dark:ring-blue-400/10 shadow-md bg-[#F6F4EF] dark:bg-[#0D1017]">
+                    <img
+                      src={member.avatar}
+                      alt={member.name}
+                      className={`w-full h-full object-cover ${member.imageClass}`}
+                    />
+                  </div>
+                  <span className="absolute bottom-0 right-0 px-2.5 py-0.5 rounded-full font-mono text-[10px] font-semibold bg-blue-600 text-white shadow-md">
+                    {member.role}
+                  </span>
+                </div>
+
+                <div className="space-y-2.5">
+                  <span className="font-mono text-[11px] uppercase tracking-wider text-blue-600 dark:text-blue-400 font-semibold">
+                    {member.tag}
+                  </span>
+                  <h3 className="text-xl sm:text-2xl font-bold tracking-tight text-[#111317] dark:text-white">
                     {member.name}
                   </h3>
-                  <p className="text-gray-600 dark:text-gray-400 mb-2 transition-colors duration-300">
-                    {member.role}
-                  </p>
-                  <p className="text-gray-700 dark:text-gray-300 transition-colors duration-300">
+                  <p className="text-sm leading-relaxed text-[#5A606D] dark:text-slate-400">
                     {member.description}
                   </p>
                 </div>
               </div>
-            ))}
-          </div>
-
-          {/* Pagination */}
-          <div className="flex justify-center mt-6 space-x-2">
-            {teamMembers.map((_, index) => (
-              <button
-                key={index}
-                onClick={() => goToSlide(index)}
-                className={`h-2 rounded-full transition-all duration-300 ${
-                  currentIndex === index
-                    ? "w-8 bg-crypto-purple"
-                    : "w-2 bg-gray-500 dark:bg-gray-400"
-                }`}
-                aria-label={`Go to team member ${index + 1}`}
-              />
-            ))}
-          </div>
+            </Tilt3DCard>
+          ))}
         </div>
       </div>
     </section>

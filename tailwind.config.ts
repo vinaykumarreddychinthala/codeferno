@@ -77,8 +77,10 @@ export default {
 				}
 			},
 			fontFamily: {
-				sans: ['Inter var', 'sans-serif'],
-				display: ['Poppins', 'sans-serif'],
+				sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+				display: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+				serif: ['Instrument Serif', 'Georgia', 'serif'],
+				mono: ['JetBrains Mono', 'monospace'],
 			},
 			borderRadius: {
 				'xs': '0.125rem',   // 2px

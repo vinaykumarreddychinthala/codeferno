@@ -1,35 +1,64 @@
-import React from 'react';
-import { Activity, Lock, Zap, Compass, LineChart, Shield } from 'lucide-react';
+import React from "react";
+import { ShieldCheck, Lock, Crosshair, Scale, Sparkles, Globe2 } from "lucide-react";
 
-export const features = [
+export interface FeatureItem {
+  tag: string;
+  icon: React.ReactNode;
+  title: string;
+  description: string;
+  metric: string;
+  span?: string;
+}
+
+export const features: FeatureItem[] = [
   {
-    icon: <Activity className="h-6 w-6" />,
-    title: "Transparency Over Profits",
-    description: "We believe trust is earned, not promised. That’s why we provide full clarity on our methods and the leads we deliver."
+    tag: "01 / EXCLUSIVITY",
+    icon: <Lock className="h-5 w-5" />,
+    title: "100% Exclusive Prospect Ownership",
+    description:
+      "Every prospect we research, verify, and book is dedicated strictly to your pipeline. We never recycle lists or resell leads across competing accounts.",
+    metric: "0% Shared Leads",
+    span: "lg:col-span-2",
   },
   {
-    icon: <Lock className="h-6 w-6" />,
-    title: "Exclusivity",
-    description: "Every lead we generate is yours alone. We never distribute or sell your leads to anyone else."
+    tag: "02 / VERIFICATION",
+    icon: <Crosshair className="h-5 w-5" />,
+    title: "Software Sourcing + Human QA",
+    description:
+      "Proprietary enrichment locates decision-makers fast, then our analysts manually verify role, intent, and financial fit before outreach.",
+    metric: "2-Layer Audit",
   },
   {
-    icon: <Zap className="h-6 w-6" />,
-    title: "Quality Over Quantity",
-    description: "While we may generate fewer leads than others, each one is carefully qualified to ensure maximum value and relevance for your business."
+    tag: "03 / TRANSPARENCY",
+    icon: <ShieldCheck className="h-5 w-5" />,
+    title: "Radical Pipeline Clarity",
+    description:
+      "You see the exact ICP criteria, outreach messaging, and qualification notes behind every booked conversation—no black-box retainers.",
+    metric: "Full Visibility",
   },
   {
-    icon: <Compass className="h-6 w-6" />,
-    title: "Reasonable Prices",
-    description: "Our pricing is fair, transparent, and aligned with market standards, without compromising on quality."
+    tag: "04 / ECONOMICS",
+    icon: <Scale className="h-5 w-5" />,
+    title: "Fair Qualification Standards",
+    description:
+      "If you flag a meeting with valid reasons showing it fell short of agreed ICP criteria, we review it fairly and don't count it against your quota.",
+    metric: "Client-First Policy",
   },
   {
-    icon: <LineChart className="h-6 w-6" />,
-    title: "Motivated Young Team",
-    description: "Our team is driven, energetic, and passionate about delivering results. Composed mainly of college students and part-time professionals, we bring fresh ideas and relentless dedication to every task."
+    tag: "05 / FOOTPRINT",
+    icon: <Globe2 className="h-5 w-5" />,
+    title: "Cross-Border Reach",
+    description:
+      "Active outbound campaigns booking decision-makers across North America, Europe (Netherlands, France, UK), and the Middle East.",
+    metric: "8 Countries",
   },
   {
-    icon: <Shield className="h-6 w-6" />,
-    title: "Our Testimonials Speak for Themselves",
-    description: "With numerous testimonials featured on our website and Instagram, our clients’ experiences reflect the quality, reliability, and results that Codeferno delivers."
-  }
+    tag: "06 / EXECUTION",
+    icon: <Sparkles className="h-5 w-5" />,
+    title: "Relentless Young Operator Team",
+    description:
+      "Backed by 10+ driven analysts and SDRs from top technical institutions who treat every client's calendar like their own venture.",
+    metric: "10+ Specialists",
+    span: "lg:col-span-2",
+  },
 ];

@@ -1,41 +1,64 @@
-import { Button } from '@/components/ui/button';
-import { ArrowRight } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import { Button } from "@/components/ui/button";
+import { ArrowRight } from "lucide-react";
+import { Tilt3DCard } from "./Tilt3DCard";
 
 const CTA = () => {
   return (
-    <section className="py-24 relative overflow-hidden transition-colors duration-300 bg-[#F3F0E6] dark:bg-gradient-to-b dark:from-crypto-blue dark:to-[#12141C]">
-      {/* Background Elements */}
-      <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute top-1/3 left-1/4 w-72 h-72 bg-crypto-purple/10 rounded-full filter blur-3xl animate-pulse-slow"></div>
-        <div className="absolute bottom-1/3 right-1/4 w-96 h-96 bg-crypto-light-purple/10 rounded-full filter blur-3xl animate-pulse-slow" style={{ animationDelay: '1.5s' }}></div>
-      </div>
-      
-      <div className="container mx-auto px-4 relative z-10">
-        <div className="max-w-4xl mx-auto bg-white border border-gray-200 rounded-2xl p-8 md:p-12 text-center backdrop-blur-md transition-colors duration-300 dark:bg-white/5 dark:border-white/10">
-          <h2 className="text-3xl md:text-4xl font-bold mb-6 animate-fade-in text-gray-900 dark:text-white transition-colors duration-300">
-            Ready to Expand Your Business with <span className="text-gradient">New Clients</span>?
-          </h2>
-          <p className="text-gray-700 dark:text-gray-300 text-lg mb-8 max-w-2xl mx-auto animate-fade-in" style={{ animationDelay: '0.2s' }}>
-            Join the growing number of business owners who have partnered with Codeferno to successfully grow their client network.
+    <section className="py-24 sm:py-28 bg-[#F6F4EF] dark:bg-[#090B10] border-t border-[#E4E0D8] dark:border-white/5 transition-colors duration-300">
+      <div className="container mx-auto px-4 max-w-5xl perspective-1200">
+        <Tilt3DCard
+          maxTilt={4}
+          className="relative rounded-3xl overflow-hidden bg-[#111317] dark:bg-[#131823] border border-white/10 p-9 sm:p-14 text-center shadow-[0_32px_72px_-16px_rgba(17,19,23,0.45)]"
+        >
+          {/* Ambient radial glow */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(59,130,246,0.28),transparent_65%)]"
+          />
 
-          </p>
-          <div className="flex flex-col sm:flex-row justify-center gap-4 animate-fade-in" style={{ animationDelay: '0.4s' }}>
-            <a href="https://calendly.com/codeferno/15-minute-discussions 
-" target="blank">
-            <Button size="lg" className="bg-crypto-purple hover:bg-crypto-dark-purple text-white px-8 py-6">
-              Schedule a Call with Us
+          <div className="relative z-10 max-w-2xl mx-auto space-y-6 preserve-3d">
+            <span className="inline-block font-mono text-xs uppercase tracking-[0.2em] text-blue-400">
+              Ready to Scale Outbound?
+            </span>
 
-              <ArrowRight className="ml-2 h-5 w-5" />
-            </Button></a>
-            <Link to={"/case-study"}>
-            <Button variant="outline" size="lg" className="border-gray-300 text-gray-100 hover:text-gray-900 hover:bg-gray-100 py-6 transition-colors duration-300 dark:border-white/20 dark:text-white dark:hover:bg-white/5">
-              Case Studies
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-[1.1] translate-z-6">
+              Put verified buyers on your{" "}
+              <span className="font-serif italic font-normal text-blue-400">calendar</span>{" "}
+              every week.
+            </h2>
 
-            </Button></Link>
+            <p className="text-slate-300 text-base sm:text-lg leading-relaxed">
+              Partner with CodeFerno for exclusive B2B appointment setting, long-term marketing
+              partnerships, or hands-on sales team training.
+            </p>
+
+            <div className="flex flex-col sm:flex-row justify-center gap-3.5 pt-2 translate-z-6">
+              <a
+                href="https://calendly.com/codeferno/15-minute-discussions"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <Button
+                  size="lg"
+                  className="w-full sm:w-auto h-12 px-8 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold shadow-lg"
+                >
+                  Schedule a 15-Min Call
+                  <ArrowRight className="ml-2 h-4 w-4" />
+                </Button>
+              </a>
+
+              <a href="#how-it-works">
+                <Button
+                  variant="outline"
+                  size="lg"
+                  className="w-full sm:w-auto h-12 px-7 rounded-xl border-white/20 bg-white/5 text-white hover:bg-white/10 hover:text-white font-medium"
+                >
+                  Explore Our Process
+                </Button>
+              </a>
+            </div>
           </div>
-          
-        </div>
+        </Tilt3DCard>
       </div>
     </section>
   );

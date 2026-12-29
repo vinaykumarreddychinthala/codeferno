@@ -1,183 +1,186 @@
-"use client"
+import { useState, useRef, useEffect } from "react";
+import { motion, AnimatePresence } from "framer-motion";
+import { FiLinkedin, FiSend, FiCalendar } from "react-icons/fi";
+import { MessageSquare, X } from "lucide-react";
 
-import { useState, useRef, useEffect } from "react"
-import { motion, AnimatePresence } from "framer-motion"
-import { FiInstagram, FiLinkedin, FiSend, FiCalendar } from "react-icons/fi"
-import { useTheme } from "@/context/ThemeContext"
+interface ChatMessage {
+  sender: "bot" | "user";
+  text: React.ReactNode;
+}
 
-export default function CodefernoWidget({ isOpen, setIsOpen }) {
-    const { theme } = useTheme()
+export default function CodefernoWidget({
+  isOpen,
+  setIsOpen,
+}: {
+  isOpen: boolean;
+  setIsOpen: (val: boolean) => void;
+}) {
+  const [messages, setMessages] = useState<ChatMessage[]>([
+    {
+      sender: "bot",
+      text: "Hi there — I'm the CodeFerno quick guide. Pick a question below to get started:",
+    },
+  ]);
 
-    const [messages, setMessages] = useState([
-        { sender: "bot", text: "👋 Hi! I'm Codeferno Assistant. Choose a question below:" },
-    ])
-    const [suggestions, setSuggestions] = useState([
-        "Where can I contact Codeferno?",
-        "How can I book a meeting?",
-        "What services are mainly provided?",
-    ])
+  const suggestions = [
+    "Where can I contact CodeFerno?",
+    "How can I book a meeting?",
+    "What services are mainly provided?",
+  ];
 
-    const messagesEndRef = useRef(null)
+  const messagesEndRef = useRef<HTMLDivElement>(null);
 
-    useEffect(() => {
-        messagesEndRef.current?.scrollIntoView({ behavior: "smooth" })
-    }, [messages])
+  useEffect(() => {
+    messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
+  }, [messages]);
 
-    // Handle click on suggestion
-    const handleSuggestion = (question) => {
-        const userMsg = { sender: "user", text: question }
-        setMessages((prev) => [...prev, userMsg])
+  const handleSuggestion = (question: string) => {
+    setMessages((prev) => [...prev, { sender: "user", text: question }]);
 
-        let botReply = null
+    let botReply: ChatMessage | null = null;
 
-        if (question === "Where can I contact Codeferno?") {
-            botReply = {
-                sender: "bot",
-                text: (
-                    <div className="space-y-2">
-                        <p>You can contact us via these platforms:</p>
-                        <div className="flex flex-col gap-2">
-                            <a href="https://t.me/codeferno" target="_blank" className="flex items-center gap-2 text-blue-400 hover:underline">
-                                <FiSend /> Telegram
-                            </a>
-                            <a href="https://www.linkedin.com/company/codeferno/" target="_blank" className="flex items-center gap-2 text-blue-400 hover:underline">
-                                <FiLinkedin /> LinkedIn
-                            </a>
-
-                            <a href="https://calendly.com/codeferno/15-minute-discussions" target="_blank" className="flex items-center gap-2 text-green-400 hover:underline">
-                                <FiCalendar /> Calendly
-                            </a>
-                        </div>
-                    </div>
-                ),
-            }
-        } else if (question === "How can I book a meeting?") {
-            botReply = {
-                sender: "bot",
-                text: (
-                    <div>
-                        You can book a meeting with us on Calendly 👉{" "}
-                        <a
-                            href="https://calendly.com/codeferno/15-minute-discussions"
-                            target="_blank"
-                            className="inline-flex items-center gap-1 text-blue-400 hover:underline"
-                        >
-                            <FiCalendar /> Book here
-                        </a>
-                    </div>
-                ),
-            }
-        } else if (question === "What services are mainly provided?") {
-            botReply = {
-                sender: "bot",
-                text: "We primarily offer appointment-setting as a service, but we’re also open to long-term, in-house marketing partnerships with medium to large companies, as well as sales team training engagements. We don't accept commission-based offers.",
-            }
-        }
-
-        if (botReply) {
-            setMessages((prev) => [...prev, botReply])
-        }
+    if (question === "Where can I contact CodeFerno?") {
+      botReply = {
+        sender: "bot",
+        text: (
+          <div className="space-y-2">
+            <p>Reach our team directly on any of these channels:</p>
+            <div className="flex flex-col gap-1.5">
+              <a
+                href="https://t.me/codeferno"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 text-blue-600 dark:text-blue-400 hover:underline font-medium"
+              >
+                <FiSend /> Telegram
+              </a>
+              <a
+                href="https://www.linkedin.com/company/codeferno/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 text-blue-600 dark:text-blue-400 hover:underline font-medium"
+              >
+                <FiLinkedin /> LinkedIn
+              </a>
+              <a
+                href="https://calendly.com/codeferno/15-minute-discussions"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 text-emerald-600 dark:text-emerald-400 hover:underline font-medium"
+              >
+                <FiCalendar /> Calendly (15-Min Call)
+              </a>
+            </div>
+          </div>
+        ),
+      };
+    } else if (question === "How can I book a meeting?") {
+      botReply = {
+        sender: "bot",
+        text: (
+          <div>
+            Schedule a 15-minute discovery call directly on Calendly:{" "}
+            <a
+              href="https://calendly.com/codeferno/15-minute-discussions"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 text-blue-600 dark:text-blue-400 hover:underline font-semibold"
+            >
+              <FiCalendar /> Book a slot
+            </a>
+          </div>
+        ),
+      };
+    } else if (question === "What services are mainly provided?") {
+      botReply = {
+        sender: "bot",
+        text: "We primarily deliver B2B appointment setting as a service, alongside long-term in-house marketing partnerships for mid-to-large companies and sales team training. Note: we do not work on commission-only models.",
+      };
     }
 
-    return (
-        <div onClick={(e) => e.stopPropagation()}>
-            {/* Floating Button */}
-            <motion.div
-                onClick={() => setIsOpen(!isOpen)}
-                className="fixed bottom-2 right-3 text-white rounded-full w-14 h-14 flex items-center justify-center shadow-lg cursor-pointer z-50"
-                whileHover={{ scale: 1.1 }}
-                whileTap={{ scale: 0.95 }}
-                animate={{
-                    rotate: isOpen ? 180 : 0,
-                    backgroundColor: isOpen
-                        ? (theme === "light" ? "#4f46e5" : "#1d4ed8")
-                        : (theme === "light" ? "#2563eb" : "#1e3a8a"),
-                }}
-                transition={{ duration: 0.2 }}
-            >
-                {isOpen ? "✖" : "💬"}
-            </motion.div>
+    if (botReply) {
+      setMessages((prev) => [...prev, botReply as ChatMessage]);
+    }
+  };
 
-            {/* Chat Window */}
-            <AnimatePresence>
-                {isOpen && (
-                    <motion.div
-                        initial={{ opacity: 0, scale: 0.8, y: 20 }}
-                        animate={{ opacity: 1, scale: 1, y: 0 }}
-                        exit={{ opacity: 0, scale: 0.8, y: 20 }}
-                        transition={{ type: "spring", damping: 20, stiffness: 300 }}
-                        className={`fixed bottom-20 right-5 w-80 h-[26rem] shadow-xl rounded-lg flex flex-col overflow-hidden z-50 transition-colors duration-300
-                            ${theme === "dark"
-                                ? "bg-[#0b0e18] border border-gray-700 text-gray-100"
-                                : "bg-[#FAF6ED] border border-gray-200 text-gray-800"
-                            }`}
-                    >
-                        {/* Header */}
-                        <div className={`p-3 flex justify-between items-center border-b transition-colors duration-300
-                            ${theme === "dark"
-                                ? "bg-[#111421] border-gray-700 text-gray-100"
-                                : "bg-[#FDFBF5] border-gray-200 text-gray-800"
-                            }`}>
-                            <div className="flex items-center">
-                                <div className="w-2 h-2 bg-green-500 rounded-full mr-2 animate-pulse"></div>
-                                <span className="font-semibold">Codeferno Assistant</span>
-                            </div>
-                            <button
-                                onClick={() => setIsOpen(false)}
-                                className="text-gray-500 hover:text-gray-800 dark:hover:text-white p-1 rounded transition"
-                            >
-                                ✖
-                            </button>
-                        </div>
+  return (
+    <div onClick={(e) => e.stopPropagation()}>
+      {/* Floating Trigger */}
+      <motion.button
+        type="button"
+        aria-label={isOpen ? "Close CodeFerno Assistant" : "Open CodeFerno Assistant"}
+        onClick={() => setIsOpen(!isOpen)}
+        whileHover={{ scale: 1.06 }}
+        whileTap={{ scale: 0.94 }}
+        className="fixed bottom-5 right-5 h-13 w-13 p-3.5 rounded-2xl bg-[#111317] dark:bg-blue-600 text-white shadow-[0_12px_32px_rgba(17,19,23,0.3)] border border-white/15 flex items-center justify-center z-50"
+      >
+        {isOpen ? <X className="h-5 w-5" /> : <MessageSquare className="h-5 w-5" />}
+      </motion.button>
 
-                        {/* Messages */}
-                        <div className="flex-1 p-3 overflow-y-auto space-y-3 text-sm">
-                            {messages.map((msg, idx) => (
-                                <motion.div
-                                    key={idx}
-                                    initial={{ opacity: 0, y: 10 }}
-                                    animate={{ opacity: 1, y: 0 }}
-                                    transition={{ duration: 0.2 }}
-                                    className={`p-3 rounded-lg max-w-[80%] ${msg.sender === "user"
-                                            ? "bg-blue-500 text-white ml-auto rounded-br-none"
-                                            : theme === "dark"
-                                                ? "bg-[#1a1f2e] text-gray-100 mr-auto rounded-bl-none"
-                                                : "bg-gray-100 text-gray-800 mr-auto rounded-bl-none"
-                                        }`}
-                                >
-                                    {typeof msg.text === "string" ? msg.text : msg.text}
-                                </motion.div>
-                            ))}
-                            <div ref={messagesEndRef} />
-                        </div>
+      {/* Assistant Panel */}
+      <AnimatePresence>
+        {isOpen && (
+          <motion.div
+            initial={{ opacity: 0, scale: 0.92, y: 16 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            exit={{ opacity: 0, scale: 0.92, y: 16 }}
+            transition={{ type: "spring", damping: 24, stiffness: 320 }}
+            className="fixed bottom-20 right-5 w-80 sm:w-96 h-[27rem] rounded-2xl flex flex-col overflow-hidden z-50 bg-white dark:bg-[#131823] border border-[#E4E0D8] dark:border-white/15 shadow-2xl"
+          >
+            {/* Header */}
+            <div className="px-4 py-3 flex items-center justify-between border-b border-[#E4E0D8] dark:border-white/10 bg-[#F6F4EF] dark:bg-[#0D1017]">
+              <div className="flex items-center gap-2">
+                <span className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
+                <span className="text-sm font-bold text-[#111317] dark:text-white">
+                  CodeFerno Assistant
+                </span>
+              </div>
+              <button
+                type="button"
+                onClick={() => setIsOpen(false)}
+                className="text-[#5A606D] hover:text-[#111317] dark:text-slate-400 dark:hover:text-white p-1 rounded-lg transition-colors"
+                aria-label="Close"
+              >
+                <X className="h-4 w-4" />
+              </button>
+            </div>
 
-                        {/* Suggestions */}
-                        {suggestions.length > 0 && (
-                            <motion.div
-                                initial={{ opacity: 0, y: 10 }}
-                                animate={{ opacity: 1, y: 0 }}
-                                className={`p-2 flex flex-wrap gap-2 border-t transition-colors duration-300
-                                    ${theme === "dark"
-                                        ? "bg-[#111421] border-gray-700"
-                                        : "bg-[#FDFBF5] border-gray-200"
-                                    }`}
-                            >
-                                {suggestions.map((s, i) => (
-                                    <motion.button
-                                        key={i}
-                                        whileHover={{ scale: 1.05 }}
-                                        whileTap={{ scale: 0.95 }}
-                                        onClick={() => handleSuggestion(s)}
-                                        className="text-xs px-3 py-1.5 bg-emerald-100 hover:bg-emerald-200 text-emerald-700 rounded-full transition-all dark:bg-emerald-900/40 dark:text-emerald-300 dark:hover:bg-emerald-800/60"
-                                    >
-                                        {s}
-                                    </motion.button>
-                                ))}
-                            </motion.div>
-                        )}
-                    </motion.div>
-                )}
-            </AnimatePresence>
-        </div>
-    )
+            {/* Messages */}
+            <div className="flex-1 p-4 overflow-y-auto space-y-3 text-sm">
+              {messages.map((msg, idx) => (
+                <motion.div
+                  key={idx}
+                  initial={{ opacity: 0, y: 8 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.2 }}
+                  className={`p-3 rounded-2xl max-w-[85%] leading-relaxed ${
+                    msg.sender === "user"
+                      ? "bg-blue-600 text-white ml-auto rounded-br-sm"
+                      : "bg-[#F6F4EF] dark:bg-white/5 text-[#111317] dark:text-slate-200 mr-auto rounded-bl-sm border border-[#E4E0D8]/60 dark:border-white/10"
+                  }`}
+                >
+                  {msg.text}
+                </motion.div>
+              ))}
+              <div ref={messagesEndRef} />
+            </div>
+
+            {/* Quick Questions */}
+            <div className="p-3 flex flex-wrap gap-1.5 border-t border-[#E4E0D8] dark:border-white/10 bg-[#F6F4EF]/70 dark:bg-[#0D1017]">
+              {suggestions.map((s) => (
+                <button
+                  key={s}
+                  type="button"
+                  onClick={() => handleSuggestion(s)}
+                  className="text-xs px-3 py-1.5 rounded-full bg-white dark:bg-white/5 hover:bg-blue-600 hover:text-white dark:hover:bg-blue-600 text-[#111317] dark:text-slate-200 border border-[#E4E0D8] dark:border-white/10 transition-colors"
+                >
+                  {s}
+                </button>
+              ))}
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </div>
+  );
 }
