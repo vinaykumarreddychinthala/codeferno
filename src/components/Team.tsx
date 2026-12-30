@@ -27,7 +27,7 @@ const Team = () => {
       id="about"
       className="py-24 sm:py-28 bg-[#EFECE5] dark:bg-[#0D1017] border-t border-[#E4E0D8] dark:border-white/5 transition-colors duration-300"
     >
-      <div className="container mx-auto px-4 max-w-6xl">
+      <div className="container guimx-auto px-4 max-w-6xl">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
           <div className="space-y-3 max-w-2xl">
             <span className="font-mono text-xs uppercase tracking-[0.18em] text-blue-600 dark:text-blue-400 font-semibold">

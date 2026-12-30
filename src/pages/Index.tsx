@@ -2,6 +2,7 @@
 import { useEffect, useState } from 'react';
 import Navbar from '@/components/Navbar';
 import Hero from '@/components/Hero';
+import TrustedBy from '@/components/TrustedBy';
 import Features from '@/components/Features';
 import HowItWorks from '@/components/HowItWorks';
 import Testimonials from '@/components/Testimonials';
@@ -23,6 +24,7 @@ const [isOpen, setIsOpen] = useState(false)
     <div className="min-h-screen overflow-x-hidden">
       <Navbar />
       <Hero />
+      <TrustedBy />
       <Features />
       <HowItWorks />
       <Testimonials />
