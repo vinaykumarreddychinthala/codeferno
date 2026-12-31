@@ -26,12 +26,9 @@ const Hero = () => {
             </div>
 
             {/* Headline */}
-            <h1 className="text-4xl sm:text-5xl font-extrabold tracking-[-0.035em] leading-[1.06] text-[#111317] dark:text-white">
+            <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight leading-[1.1] text-[#111317] dark:text-white">
               Sales-ready meetings with{" "}
-              <span className="font-serif italic font-normal text-blue-600 dark:text-blue-400">
-                verified
-              </span>{" "}
-              decision-makers.
+              <span className="text-blue-600 dark:text-blue-400">verified</span> decision-makers.
             </h1>
 
             {/* Subtext */}
@@ -69,7 +66,7 @@ const Hero = () => {
             </div>
 
             {/* Proof Metrics Bar */}
-            <div className="pt-6 border-t border-[#E4E0D8] dark:border-white/10 grid grid-cols-3 gap-4 sm:gap-6 max-w-lg">
+            <div className="pt-6 border-t border-[#E4E0D8] dark:border-white/10 grid grid-cols-3 gap-3 sm:gap-6 max-w-lg">
               <div>
                 <p className="font-mono text-2xl sm:text-3xl font-bold tracking-tight text-[#111317] dark:text-white">
                   $500K+
@@ -88,7 +85,7 @@ const Hero = () => {
               </div>
               <div>
                 <p className="font-mono text-2xl sm:text-3xl font-bold tracking-tight text-[#111317] dark:text-white">
-                  8
+                  10
                 </p>
                 <p className="text-xs sm:text-sm text-[#5A606D] dark:text-slate-400 mt-0.5">
                   Active Countries

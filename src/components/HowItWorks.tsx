@@ -133,11 +133,9 @@ const HowItWorks = () => {
             <span className="font-mono text-xs uppercase tracking-[0.18em] text-blue-600 dark:text-blue-400 font-semibold">
               Execution Blueprint
             </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-[2.75rem] font-extrabold tracking-tight leading-[1.12] text-[#111317] dark:text-white">
+            <h2 className="text-3xl sm:text-4xl lg:text-[2.6rem] font-extrabold tracking-tight leading-[1.15] text-[#111317] dark:text-white">
               How your pipeline{" "}
-              <span className="font-serif italic font-normal text-blue-600 dark:text-blue-400">
-                branches &amp; converts.
-              </span>
+              <span className="text-blue-600 dark:text-blue-400">branches &amp; converts.</span>
             </h2>
           </div>
           <p className="text-[#5A606D] dark:text-slate-400 max-w-sm text-sm leading-relaxed">

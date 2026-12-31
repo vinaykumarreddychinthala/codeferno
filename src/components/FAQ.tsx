@@ -20,11 +20,9 @@ const FAQ = () => {
             <span className="font-mono text-xs uppercase tracking-[0.18em] text-blue-600 dark:text-blue-400 font-semibold">
               FAQ
             </span>
-            <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-[1.12] text-[#111317] dark:text-white">
+            <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-[1.15] text-[#111317] dark:text-white">
               Straight answers on{" "}
-              <span className="font-serif italic font-normal text-blue-600 dark:text-blue-400">
-                qualification &amp; terms.
-              </span>
+              <span className="text-blue-600 dark:text-blue-400">qualification &amp; terms.</span>
             </h2>
             <p className="text-sm sm:text-base text-[#5A606D] dark:text-slate-400 leading-relaxed">
               Everything you need to know about how we source leads, define qualification, and

@@ -49,8 +49,8 @@ export const features: FeatureItem[] = [
     icon: <Globe2 className="h-5 w-5" />,
     title: "Cross-Border Reach",
     description:
-      "Active outbound campaigns booking decision-makers across North America, Europe (Netherlands, France, UK), and the Middle East.",
-    metric: "8 Countries",
+      "Active outbound campaigns booking decision-makers across North America, Europe, and Asia-Pacific.",
+    metric: "10 Countries",
   },
   {
     tag: "06 / EXECUTION",

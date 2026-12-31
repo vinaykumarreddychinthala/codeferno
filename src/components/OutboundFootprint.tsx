@@ -2,7 +2,7 @@ import React, { useMemo, useState } from "react";
 import DottedMap from "dotted-map";
 import { motion, useReducedMotion } from "framer-motion";
 
-type RegionCode = "NA" | "EU" | "MENA";
+type RegionCode = "NA" | "EU" | "APAC";
 
 interface CountryEntry {
   name: string;
@@ -36,7 +36,7 @@ const OUTBOUND_DATA: {
   countries: CountryEntry[];
 } = {
   eyebrow: "Outbound Reach & Channels",
-  headline: "Trusted by B2B businesses across 8 countries",
+  headline: "Trusted by B2B businesses across 10 countries",
   vertical: "B2B Businesses",
   outcome: "Booked Appointments",
   channels: [
@@ -47,17 +47,19 @@ const OUTBOUND_DATA: {
   regions: [
     { code: "NA", label: "North America" },
     { code: "EU", label: "Europe" },
-    { code: "MENA", label: "MENA" },
+    { code: "APAC", label: "Asia-Pacific" },
   ],
   countries: [
-    { name: "United States", iso3: "USA", region: "NA", lat: 39.8283, lng: -98.5795 },
+    { name: "USA", iso3: "USA", region: "NA", lat: 39.8283, lng: -98.5795 },
     { name: "Canada", iso3: "CAN", region: "NA", lat: 56.1304, lng: -106.3468 },
-    { name: "United Kingdom", iso3: "GBR", region: "EU", lat: 54.0, lng: -2.5 },
     { name: "Netherlands", iso3: "NLD", region: "EU", lat: 52.1326, lng: 5.2913 },
     { name: "France", iso3: "FRA", region: "EU", lat: 46.2276, lng: 2.2137 },
-    { name: "Germany", iso3: "DEU", region: "EU", lat: 51.1657, lng: 10.4515 },
-    { name: "United Arab Emirates", iso3: "ARE", region: "MENA", lat: 24.2, lng: 54.4 },
-    { name: "Saudi Arabia", iso3: "SAU", region: "MENA", lat: 23.8859, lng: 45.0792 },
+    { name: "India", iso3: "IND", region: "APAC", lat: 20.5937, lng: 78.9629 },
+    { name: "Mauritius", iso3: "MUS", region: "APAC", lat: -20.3484, lng: 57.5522 },
+    { name: "Brunei", iso3: "BRN", region: "APAC", lat: 4.5353, lng: 114.7277 },
+    { name: "Philippines", iso3: "PHL", region: "APAC", lat: 12.8797, lng: 121.774 },
+    { name: "Malaysia", iso3: "MYS", region: "APAC", lat: 4.2105, lng: 101.9758 },
+    { name: "Australia", iso3: "AUS", region: "APAC", lat: -25.2744, lng: 133.7751 },
   ],
 };
 
@@ -85,15 +87,19 @@ const OutboundFootprint: React.FC = () => {
     const dotRegionLookup = new Map<string, RegionCode>();
 
     OUTBOUND_DATA.countries.forEach((country) => {
-      const countryMap = new DottedMap({
-        height: 50,
-        grid: "diagonal",
-        region: WORLD_REGION,
-        countries: [country.iso3],
-      });
-      countryMap.getPoints().forEach((pt) => {
-        dotRegionLookup.set(`${pt.x.toFixed(2)}:${pt.y.toFixed(2)}`, country.region);
-      });
+      try {
+        const countryMap = new DottedMap({
+          height: 50,
+          grid: "diagonal",
+          region: WORLD_REGION,
+          countries: [country.iso3],
+        });
+        countryMap.getPoints().forEach((pt) => {
+          dotRegionLookup.set(`${pt.x.toFixed(2)}:${pt.y.toFixed(2)}`, country.region);
+        });
+      } catch {
+        // Small island nations (e.g. Mauritius) may not exist in simplified GeoJSON; pin still renders accurately
+      }
     });
 
     const countryMarkers = OUTBOUND_DATA.countries.map((country) => {
@@ -279,9 +285,9 @@ const OutboundFootprint: React.FC = () => {
                 CodeFerno Active Countries Map
               </title>
               <desc id="footprint-map-desc">
-                Dotted world map highlighting 8 active countries across North America (United
-                States, Canada), Europe (United Kingdom, Netherlands, France, Germany), and MENA
-                (United Arab Emirates, Saudi Arabia).
+                Dotted world map highlighting 10 active countries across North America (USA,
+                Canada), Europe (Netherlands, France), and Asia-Pacific &amp; Indian Ocean (India,
+                Mauritius, Brunei, Philippines, Malaysia, Australia).
               </desc>
 
               {mapData.basePoints.map((pt, i) => {
@@ -417,8 +423,7 @@ const OutboundFootprint: React.FC = () => {
                   : "bg-[#F6F4EF] dark:bg-white/5 text-[#111317] dark:text-slate-200 border-[#E4E0D8] dark:border-white/10 hover:border-blue-600/50"
               }`}
             >
-              {region.code}
-              <span className="sr-only"> — {region.label}</span>
+              {region.label}
             </button>
           );
         })}

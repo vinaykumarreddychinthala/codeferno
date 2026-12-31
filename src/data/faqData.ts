@@ -22,7 +22,7 @@ export const faqItems = [
   {
     question: "Which regions do you cover?",
     answer:
-      "Most of our active outbound pipelines target qualified B2B buyers across North America, Europe (including the Netherlands, France, and the UK), and the Middle East.",
+      "Most of our active outbound pipelines target qualified B2B buyers across North America (USA, Canada), Europe (Netherlands, France), and Asia-Pacific (India, Mauritius, Brunei, Philippines, Malaysia, Australia).",
   },
   {
     question: "What payment methods do you accept?",

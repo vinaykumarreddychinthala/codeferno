@@ -21,10 +21,9 @@ const CTA = () => {
               Ready to Scale Outbound?
             </span>
 
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-[1.1] translate-z-6">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-[1.12] translate-z-6">
               Put verified buyers on your{" "}
-              <span className="font-serif italic font-normal text-blue-400">calendar</span>{" "}
-              every week.
+              <span className="text-blue-400">calendar</span> every week.
             </h2>
 
             <p className="text-slate-300 text-base sm:text-lg leading-relaxed">

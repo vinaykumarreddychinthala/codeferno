@@ -33,12 +33,9 @@ const Team = () => {
             <span className="font-mono text-xs uppercase tracking-[0.18em] text-blue-600 dark:text-blue-400 font-semibold">
               About Us
             </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-[2.75rem] font-extrabold tracking-tight text-[#111317] dark:text-white">
-              Meet the{" "}
-              <span className="font-serif italic font-normal text-blue-600 dark:text-blue-400">
-                founders
-              </span>{" "}
-              behind the pipeline.
+            <h2 className="text-3xl sm:text-4xl lg:text-[2.6rem] font-extrabold tracking-tight text-[#111317] dark:text-white">
+              Meet the <span className="text-blue-600 dark:text-blue-400">founders</span> behind the
+              pipeline.
             </h2>
           </div>
           <p className="text-sm sm:text-base text-[#5A606D] dark:text-slate-400 max-w-md">

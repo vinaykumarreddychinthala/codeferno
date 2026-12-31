@@ -20,7 +20,7 @@ const Footer = () => {
             </Link>
             <p className="text-sm text-[#5A606D] dark:text-slate-400 max-w-sm leading-relaxed">
               B2B appointment setting and qualified outbound pipelines across North America, Europe,
-              and the Middle East.
+              and Asia-Pacific.
             </p>
             <div className="flex items-center gap-3 pt-1">
               <a
@@ -125,7 +125,7 @@ const Footer = () => {
 
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[#5A606D] dark:text-slate-500">
           <p>&copy; {new Date().getFullYear()} CodeFerno. All rights reserved.</p>
-          <p className="font-mono">North America · Europe · Middle East</p>
+          <p className="font-mono">North America · Europe · Asia-Pacific</p>
         </div>
       </div>
     </footer>

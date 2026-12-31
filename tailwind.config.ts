@@ -77,10 +77,9 @@ export default {
 				}
 			},
 			fontFamily: {
-				sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
-				display: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
-				serif: ['Instrument Serif', 'Georgia', 'serif'],
-				mono: ['JetBrains Mono', 'monospace'],
+				sans: ['Inter', 'system-ui', 'sans-serif'],
+				display: ['Manrope', 'Inter', 'system-ui', 'sans-serif'],
+				mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace'],
 			},
 			borderRadius: {
 				'xs': '0.125rem',   // 2px

@@ -1,4 +1,3 @@
-import { Play } from "lucide-react";
 import { videoTestimonials } from "../data/testimonials";
 import { Tilt3DCard } from "./Tilt3DCard";
 
@@ -14,11 +13,9 @@ const Testimonials = () => {
             <span className="font-mono text-xs uppercase tracking-[0.18em] text-blue-600 dark:text-blue-400 font-semibold">
               Client Proof
             </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-[2.75rem] font-extrabold tracking-tight text-[#111317] dark:text-white">
+            <h2 className="text-3xl sm:text-4xl lg:text-[2.6rem] font-extrabold tracking-tight text-[#111317] dark:text-white">
               Hear directly from{" "}
-              <span className="font-serif italic font-normal text-blue-600 dark:text-blue-400">
-                our partners.
-              </span>
+              <span className="text-blue-600 dark:text-blue-400">our partners.</span>
             </h2>
           </div>
           <p className="text-sm text-[#5A606D] dark:text-slate-400 max-w-sm">
@@ -45,8 +42,7 @@ const Testimonials = () => {
                 />
               </div>
               <div className="flex items-center justify-between pt-3 px-1">
-                <span className="text-sm font-semibold text-[#111317] dark:text-white flex items-center gap-1.5">
-                  <Play className="h-3.5 w-3.5 text-blue-600 dark:text-blue-400" />
+                <span className="text-sm font-semibold text-[#111317] dark:text-white">
                   {video.title}
                 </span>
                 <span className="font-mono text-[11px] text-[#5A606D] dark:text-slate-400">

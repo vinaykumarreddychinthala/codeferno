@@ -125,7 +125,7 @@ export default function CodefernoWidget({
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.92, y: 16 }}
             transition={{ type: "spring", damping: 24, stiffness: 320 }}
-            className="fixed bottom-20 right-5 w-80 sm:w-96 h-[27rem] rounded-2xl flex flex-col overflow-hidden z-50 bg-white dark:bg-[#131823] border border-[#E4E0D8] dark:border-white/15 shadow-2xl"
+            className="fixed bottom-20 right-4 sm:right-5 w-[calc(100vw-2rem)] sm:w-96 h-[26rem] sm:h-[27rem] rounded-2xl flex flex-col overflow-hidden z-50 bg-white dark:bg-[#131823] border border-[#E4E0D8] dark:border-white/15 shadow-2xl"
           >
             {/* Header */}
             <div className="px-4 py-3 flex items-center justify-between border-b border-[#E4E0D8] dark:border-white/10 bg-[#F6F4EF] dark:bg-[#0D1017]">
