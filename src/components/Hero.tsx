@@ -33,8 +33,8 @@ const Hero = () => {
 
             {/* Subtext */}
             <p className="text-base sm:text-lg leading-relaxed text-[#5A606D] dark:text-slate-300 max-w-xl">
-              CodeFerno builds private outbound pipelines for B2B businesses. Using targeted cold
-              emails, LinkedIn, and Reddit, backed by manual human QA, we put exclusive,
+              CodeFerno builds private outbound pipelines for B2B businesses. Using targeted
+              emails, LinkedIn, and social media, backed by manual human QA, we put exclusive,
               budget-qualified prospects directly onto your calendar.
             </p>
 
@@ -69,15 +69,15 @@ const Hero = () => {
             <div className="pt-6 border-t border-[#E4E0D8] dark:border-white/10 grid grid-cols-3 gap-3 sm:gap-6 max-w-lg">
               <div>
                 <p className="font-mono text-2xl sm:text-3xl font-bold tracking-tight text-[#111317] dark:text-white">
-                  $500K+
+                  $800K+
                 </p>
                 <p className="text-xs sm:text-sm text-[#5A606D] dark:text-slate-400 mt-0.5">
-                  Client Revenue Impact
+                  Revenue Generated
                 </p>
               </div>
               <div>
                 <p className="font-mono text-2xl sm:text-3xl font-bold tracking-tight text-[#111317] dark:text-white">
-                  20+
+                  30+
                 </p>
                 <p className="text-xs sm:text-sm text-[#5A606D] dark:text-slate-400 mt-0.5">
                   B2B Partners Served
@@ -85,7 +85,7 @@ const Hero = () => {
               </div>
               <div>
                 <p className="font-mono text-2xl sm:text-3xl font-bold tracking-tight text-[#111317] dark:text-white">
-                  10
+                  11
                 </p>
                 <p className="text-xs sm:text-sm text-[#5A606D] dark:text-slate-400 mt-0.5">
                   Active Countries

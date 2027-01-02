@@ -177,17 +177,17 @@ const Features = () => {
                 Software Sourcing + Human QA
               </h3>
               <p className="text-sm leading-relaxed text-[#5A606D] dark:text-slate-400">
-                Proprietary enrichment locates decision-makers fast, then our analysts manually
-                verify role, intent, and financial fit before outreach.
+                Our software finds the right contacts fast, and our team manually checks every
+                person&apos;s role, interest, and budget before reaching out.
               </p>
             </div>
 
             {/* QA Check Visual */}
             <div className="space-y-2 rounded-2xl bg-[#F6F4EF] dark:bg-[#0D1017] border border-[#E4E0D8] dark:border-white/10 p-4">
               {[
-                { label: "Software enrichment & domain validation", badge: "Layer 1" },
-                { label: "Manual decision-maker & budget QA", badge: "Layer 2" },
-                { label: "Approved for outreach queue", badge: "Passed" },
+                { label: "Software finds & checks email domains", badge: "Step 1" },
+                { label: "Team verifies role & budget fit", badge: "Step 2" },
+                { label: "Ready for outreach", badge: "Approved" },
               ].map((row) => (
                 <div
                   key={row.label}
@@ -227,24 +227,26 @@ const Features = () => {
 
               <div className="space-y-2">
                 <h3 className="text-lg sm:text-xl font-bold tracking-tight text-[#111317] dark:text-white">
-                  Radical Pipeline Clarity
+                  Open Pipeline, Zero Guesswork
                 </h3>
                 <p className="text-sm leading-relaxed text-[#5A606D] dark:text-slate-400">
-                  You see the exact ICP criteria, outreach messaging, and qualification notes behind
-                  every booked conversation—no black-box retainers.
+                  See who we target, what we send, and why each lead qualified before you ever hop
+                  on the call.
                 </p>
               </div>
             </div>
 
             <div className="rounded-xl bg-[#F6F4EF] dark:bg-[#0D1017] border border-[#E4E0D8] dark:border-white/10 p-3.5 space-y-1.5 text-xs">
               <div className="flex justify-between text-[#5A606D] dark:text-slate-400">
-                <span>Pre-Call Context</span>
-                <span className="font-semibold text-[#111317] dark:text-white">Included</span>
+                <span>Lead Notes</span>
+                <span className="font-semibold text-[#111317] dark:text-white">
+                  Shared Before Call
+                </span>
               </div>
               <div className="flex justify-between text-[#5A606D] dark:text-slate-400">
-                <span>Source Channel</span>
+                <span>Channels</span>
                 <span className="font-semibold text-blue-600 dark:text-blue-400">
-                  Email / LinkedIn / Reddit
+                  Emails / LinkedIn / Social Media
                 </span>
               </div>
             </div>
@@ -306,7 +308,7 @@ const Features = () => {
                   </span>
                 </div>
                 <span className="text-[11px] font-semibold text-blue-600 dark:text-blue-400">
-                  10 Countries
+                  11 Countries
                 </span>
               </div>
 
@@ -359,7 +361,7 @@ const Features = () => {
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">
                 <div className="flex flex-wrap gap-2">
-                  {["Research", "Inbox Ops", "LinkedIn & Reddit"].map((pill) => (
+                  {["Research", "Inbox Ops", "LinkedIn & Social Media"].map((pill) => (
                     <span
                       key={pill}
                       className="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-1.5 rounded-xl bg-[#F6F4EF] dark:bg-[#0D1017] border border-[#E4E0D8] dark:border-white/10 text-[#111317] dark:text-slate-200"

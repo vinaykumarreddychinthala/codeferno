@@ -49,13 +49,13 @@ const FLOW_NODES: FlowNode[] = [
     xPct: 70,
     yPct: 18,
   },
-  // Branch 2: Reddit
+  // Branch 2: Social Media
   {
-    id: "reddit-intent",
-    label: "Reddit Intent",
+    id: "social-intent",
+    label: "Social Media",
     branch: "reddit",
     description:
-      "Intent and keyword-based outreach on Reddit—monitoring active conversations and engaging high-intent buyers.",
+      "Intent and keyword-based outreach across social media—monitoring active conversations and engaging high-intent buyers.",
     xPct: 48,
     yPct: 50,
   },
@@ -108,8 +108,8 @@ const MOBILE_BRANCHES = [
     nodes: ["warmup", "bulk-email", "replies"],
   },
   {
-    title: "Reddit Track",
-    nodes: ["reddit-intent"],
+    title: "Social Media Track",
+    nodes: ["social-intent"],
   },
   {
     title: "LinkedIn & Company Track",

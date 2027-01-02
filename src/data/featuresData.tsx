@@ -50,7 +50,7 @@ export const features: FeatureItem[] = [
     title: "Cross-Border Reach",
     description:
       "Active outbound campaigns booking decision-makers across North America, Europe, and Asia-Pacific.",
-    metric: "10 Countries",
+    metric: "11 Countries",
   },
   {
     tag: "06 / EXECUTION",

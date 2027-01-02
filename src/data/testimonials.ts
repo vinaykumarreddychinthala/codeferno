@@ -1,17 +1,17 @@
 export const videoTestimonials = [
   {
     id: "eHbFHfd6k-U",
-    title: "Client Growth Story 01",
+    title: "Learn & Earn",
     label: "Partner Review",
   },
   {
     id: "A5TJx8kkrfY",
-    title: "Client Growth Story 02",
+    title: "InfiStack",
     label: "Pipeline Impact",
   },
   {
     id: "VMjYgv1CeEU",
-    title: "Client Growth Story 03",
+    title: "Hope Network",
     label: "Outbound Results",
   },
 ];

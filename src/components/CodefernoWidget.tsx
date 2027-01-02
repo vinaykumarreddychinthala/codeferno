@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { FiLinkedin, FiSend, FiCalendar } from "react-icons/fi";
+import { FiLinkedin, FiCalendar } from "react-icons/fi";
 import { MessageSquare, X } from "lucide-react";
 
 interface ChatMessage {
@@ -46,14 +46,6 @@ export default function CodefernoWidget({
           <div className="space-y-2">
             <p>Reach our team directly on any of these channels:</p>
             <div className="flex flex-col gap-1.5">
-              <a
-                href="https://t.me/codeferno"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-2 text-blue-600 dark:text-blue-400 hover:underline font-medium"
-              >
-                <FiSend /> Telegram
-              </a>
               <a
                 href="https://www.linkedin.com/company/codeferno/"
                 target="_blank"

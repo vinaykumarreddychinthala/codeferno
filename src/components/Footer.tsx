@@ -1,4 +1,4 @@
-import { Linkedin, Send } from "lucide-react";
+import { Linkedin } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const Footer = () => {
@@ -31,15 +31,6 @@ const Footer = () => {
                 className="p-2.5 rounded-xl border border-[#E4E0D8] dark:border-white/10 bg-white dark:bg-white/5 text-[#5A606D] dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
               >
                 <Linkedin className="h-4 w-4" />
-              </a>
-              <a
-                href="https://t.me/codeferno"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="CodeFerno Telegram"
-                className="p-2.5 rounded-xl border border-[#E4E0D8] dark:border-white/10 bg-white dark:bg-white/5 text-[#5A606D] dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
-              >
-                <Send className="h-4 w-4" />
               </a>
             </div>
           </div>

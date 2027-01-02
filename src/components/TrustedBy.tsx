@@ -62,7 +62,7 @@ const TrustedBy: React.FC = () => {
     >
       <div className="container mx-auto px-4 max-w-6xl mb-6 sm:mb-8">
         <p className="text-center text-xs uppercase tracking-[0.18em] text-[#5A606D] dark:text-slate-400 font-semibold">
-          Trusted By Growing B2B Teams
+          Trusted By
         </p>
       </div>
 

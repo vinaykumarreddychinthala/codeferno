@@ -36,13 +36,13 @@ const OUTBOUND_DATA: {
   countries: CountryEntry[];
 } = {
   eyebrow: "Outbound Reach & Channels",
-  headline: "Trusted by B2B businesses across 10 countries",
+  headline: "Trusted by B2B businesses across 11 countries",
   vertical: "B2B Businesses",
   outcome: "Booked Appointments",
   channels: [
-    { id: "email", label: "Cold Email" },
+    { id: "email", label: "Emails" },
     { id: "linkedin", label: "LinkedIn" },
-    { id: "reddit", label: "Reddit" },
+    { id: "social", label: "Social Media" },
   ],
   regions: [
     { code: "NA", label: "North America" },
@@ -52,6 +52,7 @@ const OUTBOUND_DATA: {
   countries: [
     { name: "USA", iso3: "USA", region: "NA", lat: 39.8283, lng: -98.5795 },
     { name: "Canada", iso3: "CAN", region: "NA", lat: 56.1304, lng: -106.3468 },
+    { name: "United Kingdom", iso3: "GBR", region: "EU", lat: 54.0, lng: -2.5 },
     { name: "Netherlands", iso3: "NLD", region: "EU", lat: 52.1326, lng: 5.2913 },
     { name: "France", iso3: "FRA", region: "EU", lat: 46.2276, lng: 2.2137 },
     { name: "India", iso3: "IND", region: "APAC", lat: 20.5937, lng: 78.9629 },
@@ -160,7 +161,7 @@ const OutboundFootprint: React.FC = () => {
             viewBox="0 0 260 226"
             className="w-full max-w-[260px] h-auto"
             role="img"
-            aria-label="Outbound flow from Cold Email, LinkedIn, and Reddit into B2B Businesses, resulting in Booked Appointments"
+            aria-label="Outbound flow from Emails, LinkedIn, and Social Media into B2B Businesses, resulting in Booked Appointments"
           >
             {/* Connector Curves: Channels -> Vertical */}
             {channelNodes.map((node, index) => (
@@ -285,8 +286,8 @@ const OutboundFootprint: React.FC = () => {
                 CodeFerno Active Countries Map
               </title>
               <desc id="footprint-map-desc">
-                Dotted world map highlighting 10 active countries across North America (USA,
-                Canada), Europe (Netherlands, France), and Asia-Pacific &amp; Indian Ocean (India,
+                Dotted world map highlighting 11 active countries across North America (USA,
+                Canada), Europe (United Kingdom, Netherlands, France), and Asia-Pacific (India,
                 Mauritius, Brunei, Philippines, Malaysia, Australia).
               </desc>
 
