@@ -34,7 +34,7 @@ const Hero = () => {
             {/* Subtext */}
             <p className="text-base sm:text-lg leading-relaxed text-[#5A606D] dark:text-slate-300 max-w-xl">
               CodeFerno builds private outbound pipelines for B2B businesses. Using targeted cold
-              emails, LinkedIn, and Reddit—backed by manual human QA—we put exclusive,
+              emails, LinkedIn, and Reddit, backed by manual human QA, we put exclusive,
               budget-qualified prospects directly onto your calendar.
             </p>
 
