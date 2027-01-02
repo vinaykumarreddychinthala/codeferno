@@ -77,7 +77,7 @@ const Hero = () => {
               </div>
               <div>
                 <p className="font-mono text-2xl sm:text-3xl font-bold tracking-tight text-[#111317] dark:text-white">
-                  12+
+                  20+
                 </p>
                 <p className="text-xs sm:text-sm text-[#5A606D] dark:text-slate-400 mt-0.5">
                   B2B Partners Served
