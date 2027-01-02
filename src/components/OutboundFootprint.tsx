@@ -52,7 +52,7 @@ const OUTBOUND_DATA: {
   countries: [
     { name: "USA", iso3: "USA", region: "NA", lat: 39.8283, lng: -98.5795 },
     { name: "Canada", iso3: "CAN", region: "NA", lat: 56.1304, lng: -106.3468 },
-    { name: "United Kingdom", iso3: "GBR", region: "EU", lat: 54.0, lng: -2.5 },
+    { name: "United Kingdom", iso3: "GBR", region: "EU", lat: 55.8, lng: -3.5 },
     { name: "Netherlands", iso3: "NLD", region: "EU", lat: 52.1326, lng: 5.2913 },
     { name: "France", iso3: "FRA", region: "EU", lat: 46.2276, lng: 2.2137 },
     { name: "India", iso3: "IND", region: "APAC", lat: 20.5937, lng: 78.9629 },
@@ -330,7 +330,9 @@ const OutboundFootprint: React.FC = () => {
                 <div
                   key={marker.iso3}
                   style={{ left: `${marker.xPct}%`, top: `${marker.yPct}%` }}
-                  className="absolute -translate-x-1/2 -translate-y-1/2 z-10"
+                  className={`absolute -translate-x-1/2 -translate-y-1/2 ${
+                    isOpen ? "z-30" : "z-10"
+                  }`}
                 >
                   <button
                     type="button"
@@ -343,7 +345,7 @@ const OutboundFootprint: React.FC = () => {
                     onClick={() =>
                       setActiveCountry((prev) => (prev === marker.name ? null : marker.name))
                     }
-                    className={`relative flex items-center justify-center w-6 h-6 rounded-full focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 dark:focus-visible:ring-blue-400 transition-opacity duration-200 ${
+                    className={`relative flex items-center justify-center w-4 h-4 rounded-full focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 dark:focus-visible:ring-blue-400 transition-opacity duration-200 ${
                       isRegionMatch ? "opacity-100" : "opacity-25"
                     }`}
                   >
